@@ -202,6 +202,14 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-194', threadId: 'pr', date: '2026-11-20', weight: 2,
+    title: 'EUの軍民両用品の輸出管理リスト更新が発効 半導体製造装置を追加',
+    body: 'EUの軍民両用品の輸出管理リスト更新が発効。新たな対象にはモリブデンやルテニウム向けの原子層堆積装置、EUVマスクの開発・検査装置、枚葉式ウエハー洗浄装置、一部のパワー半導体スイッチとダイオードなどが含まれる。',
+    source: 'フィンランド外務省',
+    sourceUrl: 'https://valtioneuvosto.fi/en/-/update-to-eu-control-list-of-dual-use-items-enters-into-force-1',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-190', threadId: 'pr', date: '2026-11-23', weight: 2,
     title: '米BIS、東南アジア7事業体のEntity List追加規則を公開閲覧に',
     body: '米連邦官報局がBISの最終規則文書を公開閲覧に供した。先端計算品の迂回リスクを理由に、マレーシアとシンガポール各3、タイ1の事業体を追加し、米輸出管理規則の対象全品目で許可を求め、原則不許可とする内容。規則は11月23日付で発効し、11月25日に連邦官報へ正式掲載された。',

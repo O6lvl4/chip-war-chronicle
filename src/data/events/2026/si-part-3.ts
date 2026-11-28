@@ -234,6 +234,14 @@ export const EVENTS_2026_SI_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-184', threadId: 'si', date: '2026-11-23', weight: 2,
+    title: '米半導体試作拠点のCalifornia DREAMSとNorthwest AI Hubが統合へ',
+    body: '米Microelectronics Commonsの既存2拠点が統合を発表。南カリフォルニア大学が全体を主導し、スタンフォード大学は北西部門を引き続き担当する。MOSIS 2.0を通じて半導体の試作、検査、パッケージングの窓口を広げる。',
+    source: '南カリフォルニア大学 Information Sciences Institute',
+    sourceUrl: 'https://www.isi.edu/news/88360/california-dreams-and-northwest-ai-hub-unite-to-form-expanded-microelectronics-commons-hub/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-181', threadId: 'si', date: '2026-11-25', weight: 2,
     title: 'ams OSRAMとSamsung Display、超小型microLEDで提携 2.1億ユーロの出資も発表',
     body: '両社はディスプレイ向け超小型microLEDの共同開発・事業化で提携。ams OSRAMはマレーシアのKulim 2工場で生産能力の一部を確保し、Samsung Displayは共同開発に資金を出すほか、ams OSRAMの新株を2.1億ユーロで引き受ける。量産は技術・商業上の条件を満たした場合の計画。',

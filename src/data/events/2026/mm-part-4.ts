@@ -209,4 +209,12 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261127&idx=nk225',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-217', threadId: 'mm', date: '2026-11-27', weight: 2,
+    title: '米SOX指数は4.69%高、終値9186.71',
+    body: '米株式市場で、半導体関連企業で構成されるフィラデルフィア半導体株指数（SOX）が前営業日比4.69%上昇し、9186.71で取引を終えた。11月20日の8408.59と比べ、1週間で約9.25%上昇した。',
+    source: 'Nasdaq Global Index Watch',
+    sourceUrl: 'https://indexes.nasdaq.com/index/overview/sox',
+    sourceTier: 'primary',
+  },
 ];
