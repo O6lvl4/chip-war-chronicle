@@ -265,4 +265,20 @@ export const EVENTS_2026_SI_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://americas.kioxia.com/en-us/business/news/2026/ssd-20261125-1.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-185', threadId: 'si', date: '2026-11-25', weight: 2,
+    title: 'レゾナック、パネルレベル実装向け感光性絶縁フィルムを開発',
+    body: 'レゾナックは大型パネルでの先端実装向けに、露光後にアルカリ水溶液で現像できる層間絶縁フィルム「RR-X」を開発した。線幅・間隔が各1.5µmの配線を使った192時間の社内試験で、良好な絶縁信頼性を確認したと発表。量産は2027年を目指す。',
+    source: 'レゾナック公式発表',
+    sourceUrl: 'https://eu.resonac.com/2511_26/',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-186', threadId: 'si', date: '2026-11-26', weight: 2,
+    title: 'キオクシア、GPUから直接アクセスする次世代SSD「GP2」を開発',
+    body: 'キオクシアは第3世代XL-FLASHを使うGP2シリーズを開発したと発表した。512バイト単位のランダム読み出しで1800万IOPS超を同社は示し、評価用サンプルは2027年末までに限定顧客への提供を予定する。前日の米国法人発表と同じ製品で、量産や一般販売の開始ではない。',
+    source: 'キオクシア 日本向けニュースリリース',
+    sourceUrl: 'https://www.kioxia.com/ja-jp/business/news/2026/20261126-2.html',
+    sourceTier: 'primary',
+  },
 ];

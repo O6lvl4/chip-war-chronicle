@@ -234,6 +234,14 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-195', threadId: 'pr', date: '2026-11-24', weight: 2,
+    title: '米テキサス州、TSMCの工場計画に対する税優遇申請の勧告資料を公表',
+    body: 'テキサス州会計監査官は、TSMC Arizonaのブラゾス郡での先端半導体工場計画に関する学校区固定資産税の優遇申請について、勧告資料を公表した。学校区の告知に記載された投資見込みは226億ドルで、12月10日に公聴会を予定。優遇契約の承認や最終投資決定を示すものではない。',
+    source: 'テキサス州会計監査官 JETI申請J0055',
+    sourceUrl: 'https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-192', threadId: 'pr', date: '2026-11-25', weight: 2,
     title: '米USTR、製造業の過剰供給を巡る14件の通商調査で追加関税案を公表',
     body: '米通商代表部は通商法301条に基づく14件の調査で、各経済圏の措置が米国の通商に負担を与えると認定。日本・EU・中国などに対する追加関税案を示した。日本案は最恵国税率と既存の301条関税を差し引いて最大15%で、一部品目は除外案。公聴会は2027年1月25日予定で、関税の発動決定ではない。',
