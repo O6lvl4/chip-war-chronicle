@@ -249,4 +249,12 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-196', threadId: 'pr', date: '2026-11-27', weight: 2,
+    title: '米商務省、案件ごとに企業連合を募るAI輸出支援枠を新設',
+    body: '米商務省の国際貿易局は、具体的な海外案件に応じて企業連合を指定する新枠を官報で告示した。全技術層を自前で提供する必要はないが、既存設備などと合わせて一式を構成できることを示す。11月30日から随時申請を受け付ける。',
+    source: '米連邦官報 2026-24107',
+    sourceUrl: 'https://www.federalregister.gov/d/2026-24107',
+    sourceTier: 'primary',
+  },
 ];

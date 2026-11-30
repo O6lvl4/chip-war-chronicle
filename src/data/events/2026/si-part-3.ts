@@ -281,4 +281,12 @@ export const EVENTS_2026_SI_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.kioxia.com/ja-jp/business/news/2026/20261126-2.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-187', threadId: 'si', date: '2026-11-30', weight: 2,
+    title: 'イビデン、GPU向けICパッケージ基板に約1715億円の設備投資へ',
+    body: 'イビデンは岐阜県大野町の大野事業場Cell8で、GPU向け高性能ICパッケージ基板の生産能力を増強する設備投資を取締役会で決議した。投資額は約1715億円を予定し、2030年度から順次稼働・量産を始める計画。',
+    source: 'イビデン 適時開示',
+    sourceUrl: 'https://www.ibiden.com/ir/items/261130_koteshisan.pdf',
+    sourceTier: 'primary',
+  },
 ];

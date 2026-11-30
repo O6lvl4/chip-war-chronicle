@@ -217,4 +217,28 @@ export const EVENTS_2026_AI_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.together.ai/blog/introducing-preemptible-compute-the-same-compute-half-the-price',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-287', threadId: 'ai', date: '2026-11-30', weight: 2,
+    title: 'NVIDIAと4社、イスラエルにGPU20万基超を配備する計画',
+    body: 'NVIDIAはCrusoe、Highrise AI、Nebius、SDS AIとイスラエルのAI計算基盤を拡充すると発表。大規模な学習と推論向けにBlackwellとRubinのGPUを計20万基超導入し、2030年までに段階的な稼働を予定する。',
+    source: 'NVIDIA 公式発表',
+    sourceUrl: 'https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-288', threadId: 'ai', date: '2026-11-30', weight: 2,
+    title: 'Ai2、小型ハイブリッド言語モデルOlmicroを5サイズで公開',
+    body: 'Ai2は2.75億〜27億パラメータの基盤モデル5種を公開。再帰層と注意層を組み合わせ、全サイズが最大64Kトークンの入力に対応する。最終重みに加えて学習途中のチェックポイント、学習データとコード、評価結果も公開した。',
+    source: 'Ai2 Hugging Face Olmicro',
+    sourceUrl: 'https://huggingface.co/collections/allenai/olmicro',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-289', threadId: 'ai', date: '2026-11-30', weight: 1,
+    title: 'Mistral、画像・動画・テキスト検索向けClipstralの重みを公開',
+    body: 'Mistralは画像・動画・多言語テキストを同じベクトル空間に写像する12.4億パラメータのモデルを公開した。画像や動画を元の解像度と縦横比で扱い、テキストによる画像・動画検索などに使う。重みと推論コードはApache 2.0。',
+    source: 'Mistral Hugging Face モデルカード',
+    sourceUrl: 'https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B',
+    sourceTier: 'primary',
+  },
 ];

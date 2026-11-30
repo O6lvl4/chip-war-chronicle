@@ -185,4 +185,20 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://vote.cec.gov.tw/2026-ref/zh-TW/F1/00000000000000000.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-136', threadId: 'gp', date: '2026-11-29', weight: 2,
+    title: 'JMIC、米軍がオマーン湾で商船PACIFIC ARCHERを航行不能にしたと報告',
+    body: 'JMICは11月29日付の航行情報で、米軍が26日にオマーン湾で封鎖執行の一環として商船PACIFIC ARCHERを航行不能にしたと報告した。27日時点のCENTCOM集計では、封鎖に伴う商船の進路変更は158隻、航行不能は6隻。',
+    source: 'JMIC Advisory Update 118',
+    sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_118_29-nov.pdf?rev=9e8df312c250498094ab3a215c73afdb',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'gp-137', threadId: 'gp', date: '2026-11-30', weight: 2,
+    title: 'UKMTO、ホルムズ海峡を出るタンカーが27日に被弾と公表',
+    body: '英海事貿易機関（UKMTO）は30日、オマーンのハサブ沖で27日に発生したタンカー被弾の遅報を公表した。タンカーはホルムズ海峡を出る途中で、不明の飛翔体が命中した。公表時点で死傷者や環境被害の報告はなかった。',
+    source: 'UKMTO 警報228-26',
+    sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21',
+    sourceTier: 'primary',
+  },
 ];
