@@ -217,4 +217,20 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://indexes.nasdaq.com/index/overview/sox',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-218', threadId: 'mm', date: '2026-11-30', weight: 2,
+    title: '日経半導体株指数、5.03%高の1万7715.34',
+    body: '日本経済新聞社が算出する日経半導体株指数は、前営業日比848.36ポイント（5.03%）高の1万7715.34で取引を終えた。同指数は東証上場の主要な半導体関連30銘柄を対象に、時価総額で加重して算出する。',
+    source: '日経半導体株指数 日次データ',
+    sourceUrl: 'https://indexes.nikkei.co.jp/nkave/historical/nikkei_semiconductor_stock_index_daily_jp.csv',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-219', threadId: 'mm', date: '2026-11-30', weight: 2,
+    title: '11月のNANDウエハー契約価格、全製品区分で下落とTrendForce',
+    body: 'TrendForceは11月のNANDフラッシュウエハー契約価格が全製品区分で下落したと報告した。2025年末から続いた急騰と高止まりが一転し、中容量TLCの下落が最大だった。AIサーバー向けSSD需要が下支えする一方、消費者向け需要は弱かった。',
+    source: 'TrendForce 契約価格調査',
+    sourceUrl: 'https://www.trendforce.com/research/download/RP261130ZI',
+    sourceTier: 'secondary',
+  },
 ];

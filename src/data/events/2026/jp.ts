@@ -153,4 +153,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.smrj.go.jp/press/2026/qsktgp000000jwn2-att/20261120_press02.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-71', threadId: 'jp', date: '2026-11-27', weight: 2,
+    title: '改正電気事業法、12月2日施行とする政令を公布',
+    body: '政府は改正電気事業法の本則の施行日を12月2日とする政令第362号と、関係政令を整備する第363号を同日の官報で公布した。関係政令は、電力広域的運営推進機関の借り入れと機関債発行の限度額を1兆7470億円から3兆8770億円に引き上げる。',
+    source: '官報 令和8年11月27日号外第258号4頁',
+    sourceUrl: 'https://www.kanpo.go.jp/20261127/20261127g00258/20261127g002580004.html',
+    sourceTier: 'primary',
+  },
 ];
