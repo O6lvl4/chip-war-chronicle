@@ -161,4 +161,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.kanpo.go.jp/20261127/20261127g00258/20261127g002580004.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-72', threadId: 'jp', date: '2026-12-01', weight: 2,
+    title: '電気事業法の改正省令を公布、基幹送変電の認定基準を具体化',
+    body: '経済産業省は改正電気事業法の施行に合わせ、施行規則などを改正する省令第86号を公布した。基幹送変電設備の基準として送電設備の電圧17万ボルト、変電設備の出力20万キロボルトアンペアを定め、整備計画の認定申請に必要な書類も示した。',
+    source: '官報 令和8年12月1日号外第260号2頁',
+    sourceUrl: 'https://www.kanpo.go.jp/20261201/20261201g00260/20261201g002600002.html',
+    sourceTier: 'primary',
+  },
 ];

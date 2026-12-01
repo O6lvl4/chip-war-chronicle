@@ -233,4 +233,12 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.trendforce.com/research/download/RP261130ZI',
     sourceTier: 'secondary',
   },
+  {
+    id: 'mm-220', threadId: 'mm', date: '2026-12-01', weight: 2,
+    title: '世界のDRAM売上、7〜9月期は前期比24.5%増とTrendForce',
+    body: 'TrendForceの集計によると、2026年7〜9月期の世界DRAM売上高は前期比24.5%増の1926億ドル超。従来型DRAMの契約価格が上昇し、北米のクラウド事業者によるサーバー向けメモリの追加発注が価格を押し上げたと同社は分析した。',
+    source: 'TrendForce 独自集計',
+    sourceUrl: 'https://www.trendforce.com/presscenter/news/20261201-13333.html',
+    sourceTier: 'secondary',
+  },
 ];
