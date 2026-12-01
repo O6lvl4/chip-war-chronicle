@@ -241,4 +241,28 @@ export const EVENTS_2026_AI_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-290', threadId: 'ai', date: '2026-12-01', weight: 2,
+    title: 'Amazon、ソフトウェア開発向けモデルErgoの重みを公開',
+    body: 'Amazonはソフトウェア開発やエージェント用途のテキストモデルErgoをAmazon Bedrockで一般提供し、Hugging Faceに重みを公開した。独自ライセンスは条件付きで商用利用・再配布を認める。画像や動画は入力できない。',
+    source: 'Amazon FMR モデルカード',
+    sourceUrl: 'https://huggingface.co/Amazon-FMR/Ergo',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-291', threadId: 'ai', date: '2026-12-01', weight: 2,
+    title: 'AWS、NVIDIA Vera Rubin搭載のEC2 P7を一般提供',
+    body: 'AWSはNVIDIA Vera Rubin NVL72を使うP7-VeraRubin UltraServersと、8基のRubin GPUを搭載するP7-Rubinインスタンスを一般提供した。どちらもAIモデルの学習や推論に向けたEC2の計算基盤。',
+    source: 'AWS What\'s New',
+    sourceUrl: 'https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-292', threadId: 'ai', date: '2026-12-01', weight: 2,
+    title: 'AWS、推論専用Trainium3SR採用のTrn3SRを発表',
+    body: 'AWSはAI推論の応答生成を担う新チップTrainium3SRを使うTrn3SRシステムを発表した。入力処理はTrainium3、応答生成はTrn3SRが分担する。次世代Trainium4搭載UltraServerの生産開始は2027年後半を見込む。',
+    source: 'AWS News Blog',
+    sourceUrl: 'https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/',
+    sourceTier: 'primary',
+  },
 ];

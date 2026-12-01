@@ -257,4 +257,12 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.federalregister.gov/d/2026-24107',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-197', threadId: 'pr', date: '2026-12-01', weight: 2,
+    title: '英国、先端計算・半導体製造装置の輸出管理改正を施行',
+    body: '英国の輸出管理改正規則（2026年第1150号）が施行された。先端計算技術、半導体製造装置や特殊材料などの管理品目を更新する。従来の一般輸出許可を利用していた登録輸出者には2027年4月1日までの経過措置を設ける。',
+    source: '英国法令集 SI 2026/1150',
+    sourceUrl: 'https://www.legislation.gov.uk/uksi/2026/1150/made/data.html',
+    sourceTier: 'primary',
+  },
 ];
