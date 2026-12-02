@@ -241,4 +241,12 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.trendforce.com/presscenter/news/20261201-13333.html',
     sourceTier: 'secondary',
   },
+  {
+    id: 'mm-221', threadId: 'mm', date: '2026-12-02', weight: 2,
+    title: 'NANDフラッシュ上位5社の売上が前期比25.2％増、キオクシアは3位',
+    body: 'TrendForceの集計では、2026年7〜9月期のNANDフラッシュ上位5社の合計売上は前期比25.2％増の862億5000万ドル超。AIサーバー向けの企業用SSD需要が民生向けの低迷を補った。キオクシアは40％増の150億ドル超で3位に戻った。',
+    source: 'TrendForce',
+    sourceUrl: 'https://www.trendforce.com/presscenter/news/20261202-13336.html',
+    sourceTier: 'secondary',
+  },
 ];
