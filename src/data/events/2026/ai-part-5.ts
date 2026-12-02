@@ -265,4 +265,28 @@ export const EVENTS_2026_AI_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-293', threadId: 'ai', date: '2026-12-01', weight: 2,
+    title: 'CerebrasとNVIDIA、ウェハー規模チップとGPUを組み合わせる推論設計を発表',
+    body: 'CerebrasとNVIDIAは、AI推論の入力処理をNVIDIA GPU、応答生成をCerebrasのウェハー規模プロセッサに分けるデータセンター向け参照設計を発表した。両社の機器を同一クラスターに接続し、処理に必要なKVキャッシュを機器間で転送する。',
+    source: 'NVIDIA',
+    sourceUrl: 'https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-294', threadId: 'ai', date: '2026-12-01', weight: 1,
+    title: 'Ai2、調査エージェントDR-Tulu2-4Bの重みを公開',
+    body: 'Ai2は、Qwen3.5-4Bを基に、複数の資料を検索して回答をまとめる調査用モデルの重みをApache 2.0で公開した。モデルに加え、ウェブ・科学・金融の模擬検索環境のデータと学習コードも公開。実際の検索サイトではなく、固定データで学習を再現できる構成とした。',
+    source: 'Ai2 (Hugging Face)',
+    sourceUrl: 'https://huggingface.co/allenai/DR-Tulu2-4B',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-295', threadId: 'ai', date: '2026-12-02', weight: 2,
+    title: 'Ai2、画面を見てウェブを操作するMolmoWeb 2の重み・学習コードを公開',
+    body: 'Ai2はブラウザー画面を入力とするウェブ操作モデルMolmoWeb 2を公開した。重み、学習データ、学習コードを配布し、4Bと9Bの重みをApache 2.0で公開。Ai2の報告では、27B版のOnline-Mind2Web成功率は強化学習前の64.8％から75.3％に上昇した。',
+    source: 'Ai2',
+    sourceUrl: 'https://allenai.org/blog/molmoweb2',
+    sourceTier: 'primary',
+  },
 ];
