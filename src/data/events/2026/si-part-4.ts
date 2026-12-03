@@ -17,4 +17,20 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.prnewswire.com/news-releases/pcb-technologies-secures-eur-7-3-million-in-new-orders-from-leading-european-semiconductor-equipment-customer-302955273.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-190', threadId: 'si', date: '2026-12-03', weight: 2,
+    title: '大日本印刷、TGVガラスコア基板の量産ラインに430億円を投資へ',
+    body: '大日本印刷は、半導体パッケージ向けTGVガラスコア基板の量産ラインを埼玉県の久喜工場に整備すると発表した。2026～2028年度の投資額は430億円。既存建屋を改築して延べ約1万平方メートルの量産工場とし、2027年に着工、2028年内のライン稼働を目指す。',
+    source: '大日本印刷',
+    sourceUrl: 'https://www.dnp.co.jp/news/detail/20178844_1587.html',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-191', threadId: 'si', date: '2026-12-03', weight: 2,
+    title: '富士フイルム、先端レジストの開発・評価設備に約180億円を投資へ',
+    body: '富士フイルムは静岡工場の先端レジスト開発・品質保証設備に約180億円を投じると発表した。ArF液浸露光機と塗布現像機を更新し、測長機を増設する。塗布現像機などはEUVレジストの開発・評価にも使う。設備の稼働開始は2028年中を予定する。',
+    source: '富士フイルム',
+    sourceUrl: 'https://www.fujifilm.com/jp/ja/news/list/14260',
+    sourceTier: 'primary',
+  },
 ];
