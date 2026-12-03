@@ -242,6 +242,14 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceTier: 'secondary',
   },
   {
+    id: 'mm-222', threadId: 'undefined', date: '2026-12-01', weight: 2,
+    title: 'Marvell、四半期売上52％増の31.55億ドル データセンター部門は75％増',
+    body: 'Marvellは10月31日までの2027会計年度第3四半期決算を発表した。売上高は前年同期比52％増の31.55億ドルで、同社の四半期最高を更新した。データセンター部門の売上高は前年同期比75％増だった。',
+    source: 'Marvell IR',
+    sourceUrl: 'https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction',
+    sourceTier: 'primary',
+  },
+  {
     id: 'mm-221', threadId: 'mm', date: '2026-12-02', weight: 2,
     title: 'NANDフラッシュ上位5社の売上が前期比25.2％増、キオクシアは3位',
     body: 'TrendForceの集計では、2026年7〜9月期のNANDフラッシュ上位5社の合計売上は前期比25.2％増の862億5000万ドル超。AIサーバー向けの企業用SSD需要が民生向けの低迷を補った。キオクシアは40％増の150億ドル超で3位に戻った。',

@@ -265,4 +265,12 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.legislation.gov.uk/uksi/2026/1150/made/data.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-198', threadId: 'pr', date: '2026-12-03', weight: 2,
+    title: '米上院銀行委、AI向け半導体の輸出管理を巡りNVIDIAのCEOから証言',
+    body: '米上院銀行・住宅・都市問題委員会は、米国の輸出管理を監督する公開公聴会を開き、NVIDIAのジェンスン・フアンCEOが証言した。委員長は同日付の書簡で、同社に対し、輸出管理や海外取引に関わる2023年1月以降の記録を保存するよう求めた。新たな輸出規制の発動ではない。',
+    source: '米上院銀行委員長書簡',
+    sourceUrl: 'https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf',
+    sourceTier: 'primary',
+  },
 ];
