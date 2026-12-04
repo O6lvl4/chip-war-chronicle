@@ -100,9 +100,9 @@ export const EVENTS_2026_PR: TimelineEvent[] = [
   {
     id: 'pr-126', threadId: 'pr', date: '2026-08-06', weight: 2,
     title: '232条 ポリシリコン関税15%と最低輸入価格',
-    body: 'トランプ大統領が布告に署名。12月4日発効で誘導品に15%の従価税を課し、ポリシリコン21ドル/kg、インゴット・ウェーハ100ドル/kg、太陽電池0.22ドル/W、モジュール0.38ドル/Wの最低輸入価格を設ける。日本・EU・韓国・台湾等は合計15%に調整。米国の生産シェアは2005年の50%から2024年に2%未満へ落ちていた。',
-    source: 'ホワイトハウス ファクトシート',
-    sourceUrl: 'https://www.whitehouse.gov/fact-sheets/2026/08/fact-sheet-president-donald-j-trump-bolsters-national-security-and-strengthens-u-s-supply-chains-by-imposing-tariffs-on-polysilicon-and-its-derivatives/',
+    body: 'トランプ大統領が布告に署名。12月4日から対象品に従価税を課し、ポリシリコン21ドル/kg、インゴット・ウェーハ100ドル/kg、太陽電池0.22ドル/W、モジュール0.38ドル/Wの最低輸入価格を設ける。米税関・国境警備局は12月3日に実施指針を公表。従価税は原則15%、日本・EU・韓国・台湾などは通常税率との合計で15%、英国は追加10%とし、対象外品目も明示した。米国の生産シェアは2005年の50%から2024年に2%未満へ落ちていた。',
+    source: '米税関・国境警備局 実施指針（布告11052）',
+    sourceUrl: 'https://content.govdelivery.com/accounts/USDHSCBP/bulletins/434f9d4',
     sourceTier: 'primary',
   },
   {
