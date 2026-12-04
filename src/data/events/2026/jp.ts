@@ -169,4 +169,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.kanpo.go.jp/20261201/20261201g00260/20261201g002600002.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-73', threadId: 'jp', date: '2026-12-04', weight: 2,
+    title: '政府、AI・半導体などの投資を進める2027年度予算編成の基本方針を閣議決定',
+    body: '政府は2027年度予算編成の基本方針を閣議決定した。AI・半導体を含む17の戦略分野の重点項目について、今後5年間の国内投資の道筋を示す実行計画を年内に策定する方針。個別事業への予算配分を決めたものではない。',
+    source: '内閣府 令和9年度予算編成の基本方針',
+    sourceUrl: 'https://www5.cao.go.jp/keizai1/yokihoushin/r9_yosanhensei.pdf',
+    sourceTier: 'primary',
+  },
 ];

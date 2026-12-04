@@ -257,4 +257,12 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.trendforce.com/presscenter/news/20261202-13336.html',
     sourceTier: 'secondary',
   },
+  {
+    id: 'mm-223', threadId: 'mm', date: '2026-12-04', weight: 2,
+    title: 'キオクシア、米国預託株式の上場に向け登録書類案をSECに非公開提出',
+    body: 'キオクシアホールディングスは、普通株式を裏付けとする米国預託株式（ADS）の米国上場・募集に向け、Form F-1の草案を米SECに非公開で提出したと発表。上場・募集の時期、規模、価格は未定で、実施は市場環境とSEC審査手続に左右される。',
+    source: 'キオクシアホールディングス 適時開示',
+    sourceUrl: 'https://ssl4.eir-parts.net/doc/285A/tdnet/2926373/00.pdf',
+    sourceTier: 'primary',
+  },
 ];

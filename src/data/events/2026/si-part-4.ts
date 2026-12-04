@@ -18,6 +18,14 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-192', threadId: 'si', date: '2026-12-02', weight: 2,
+    title: '独AIXTRON、韓国のALD装置メーカーISAC Researchの買収で合意',
+    body: 'AIXTRONは韓国・大田のISAC Researchの全株式を取得する契約を締結した。既存のMOCVD装置に原子層堆積（ALD）装置を加え、化合物半導体向けの品ぞろえを広げる。規制当局の承認などを条件に、2027年上期の完了を見込む。',
+    source: 'AIXTRON 適時開示',
+    sourceUrl: 'https://www.aixtron.com/en/investors/news/ad-hoc-news/AIXTRON%20to%20acquire%20ALD%20company%20ISAC%20Research_n8088086',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-190', threadId: 'si', date: '2026-12-03', weight: 2,
     title: '大日本印刷、TGVガラスコア基板の量産ラインに430億円を投資へ',
     body: '大日本印刷は、半導体パッケージ向けTGVガラスコア基板の量産ラインを埼玉県の久喜工場に整備すると発表した。2026～2028年度の投資額は430億円。既存建屋を改築して延べ約1万平方メートルの量産工場とし、2027年に着工、2028年内のライン稼働を目指す。',
