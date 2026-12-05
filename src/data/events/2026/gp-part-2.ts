@@ -201,4 +201,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-138', threadId: 'gp', date: '2026-12-02', weight: 1,
+    title: 'UKMTO、ホルムズ海峡を航行中のLNGタンカーの被害を確認',
+    body: '英国海上貿易機関（UKMTO）は、ホルムズ海峡を出る途中のLNGタンカーが被害を受けたとの報告を確認した。乗組員は無事と伝えられ、船体への被害の程度と環境への影響は公表時点で不明。UKMTOは船舶に慎重な航行を求めた。',
+    source: 'UKMTO 警報 229-26',
+    sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf',
+    sourceTier: 'primary',
+  },
 ];

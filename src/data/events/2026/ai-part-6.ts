@@ -10,6 +10,22 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'ai-299', threadId: 'ai', date: '2026-12-02', weight: 2,
+    title: 'HPEとAMD、AIラックの協業を拡大 Heliosの検証済み設計を提供',
+    body: 'HPEとAMDはAI基盤の協業拡大を発表。HPEは自社のネットワーク機器を組み込んだAMD Helios AIラックの検証済み設計を提供開始した。第6世代EPYCを使うエージェント向けラックHelionのHPE版は、2027年第2四半期に提供予定。',
+    source: 'HPE 公式発表',
+    sourceUrl: 'https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-300', threadId: 'ai', date: '2026-12-03', weight: 2,
+    title: 'Ai2、3D空間を扱う画像・動画モデルMolmo 3の重みを公開',
+    body: '米アレン人工知能研究所（Ai2）は、画像・動画を扱うMolmo 3の40億・80億パラメータ版の重みを公開した。画像上の点や領域の指定に加え、奥行きや表面の向き、3Dバウンディングボックスを出力できる。モデルカードのライセンス表記はApache 2.0。',
+    source: 'Ai2 公式モデルカード（Hugging Face）',
+    sourceUrl: 'https://huggingface.co/allenai/Molmo3-8B',
+    sourceTier: 'primary',
+  },
+  {
     id: 'ai-297', threadId: 'ai', date: '2026-12-04', weight: 2,
     title: 'AlibabaのQwenチーム、Qwen4-35B-A3Bの重みをApache 2.0で公開',
     body: 'Qwenチームは画像とテキストを扱うQwen4-35B-A3Bの学習済み重みをHugging FaceとModelScopeで公開した。Apache 2.0で配布し、クラウドAPIに限らず手元の環境でも実行できるよう複数の推論基盤に対応する。',
