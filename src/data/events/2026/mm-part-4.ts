@@ -242,7 +242,7 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceTier: 'secondary',
   },
   {
-    id: 'mm-222', threadId: 'undefined', date: '2026-12-01', weight: 2,
+    id: 'mm-222', threadId: 'mm', date: '2026-12-01', weight: 2,
     title: 'Marvell、四半期売上52％増の31.55億ドル データセンター部門は75％増',
     body: 'Marvellは10月31日までの2027会計年度第3四半期決算を発表した。売上高は前年同期比52％増の31.55億ドルで、同社の四半期最高を更新した。データセンター部門の売上高は前年同期比75％増だった。',
     source: 'Marvell IR',
@@ -263,6 +263,14 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     body: 'キオクシアホールディングスは、普通株式を裏付けとする米国預託株式（ADS）の米国上場・募集に向け、Form F-1の草案を米SECに非公開で提出したと発表。上場・募集の時期、規模、価格は未定で、実施は市場環境とSEC審査手続に左右される。',
     source: 'キオクシアホールディングス 適時開示',
     sourceUrl: 'https://ssl4.eir-parts.net/doc/285A/tdnet/2926373/00.pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-224', threadId: 'mm', date: '2026-12-04', weight: 2,
+    title: '米SOX指数、6.40％安の9362.48で引け',
+    body: '米株式市場で、半導体関連銘柄で構成されるフィラデルフィア半導体株指数（SOX）が9362.48で取引を終えた。Nasdaqが提供する日次データでは前営業日の終値は10002.29で、639.81ポイント（6.40％）下落した。',
+    source: 'Nasdaq 日次指数データ（FRED）',
+    sourceUrl: 'https://fred.stlouisfed.org/data/NASDAQSOX',
     sourceTier: 'primary',
   },
 ];

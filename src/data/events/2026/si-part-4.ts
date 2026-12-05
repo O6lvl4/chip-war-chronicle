@@ -41,4 +41,12 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.fujifilm.com/jp/ja/news/list/14260',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-193', threadId: 'si', date: '2026-12-04', weight: 2,
+    title: 'TSMC、米アリゾナ州で第5工場の起工式、南キャンパスも披露',
+    body: 'TSMCは米アリゾナ州フェニックスの先端半導体第5工場の起工式を行い、拡張する南キャンパスを披露した。南北の敷地は合わせて約2000エーカーで、4nm、3nm、2nm、A14世代の製造と先端パッケージを計画している。第5工場単体の量産開始時期は発表していない。',
+    source: 'TSMC 公式発表',
+    sourceUrl: 'https://pr.tsmc.com/english/news/3358',
+    sourceTier: 'primary',
+  },
 ];

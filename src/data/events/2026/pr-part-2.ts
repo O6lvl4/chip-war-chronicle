@@ -172,7 +172,7 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
   {
     id: 'pr-186', threadId: 'pr', date: '2026-11-16', weight: 2,
     title: '米BIS、第三国データセンター経由の高度計算への遠隔アクセスを規制する規則を発表',
-    body: '米BISは第三国のデータセンターを通じた規制回避に対処する暫定最終規則を公表した。懸念国企業向けの大規模計算提供と、マレーシアなど5か国への先端半導体輸出に許可要件を設ける内容。11月19日の官報公示で同日発効と確認された。',
+    body: '米BISは先端計算の遠隔提供とマレーシアなど5か国への先端半導体輸出に許可要件を設け、11月19日に発効。12月1日付FAQでは、一部の既存の遠隔提供に限り2027年2月17日までの猶予があり、新規の遠隔提供や半導体の輸出・再輸出・国内移転にはこの90日猶予が適用されないと説明した。',
     source: '米商務省BIS / Federal Register',
     sourceUrl: 'https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors',
     sourceTier: 'primary',
@@ -244,7 +244,7 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
   {
     id: 'pr-192', threadId: 'pr', date: '2026-11-25', weight: 2,
     title: '米USTR、製造業の過剰供給を巡る14件の通商調査で追加関税案を公表',
-    body: '米通商代表部は通商法301条に基づく14件の調査で、各経済圏の措置が米国の通商に負担を与えると認定。日本・EU・中国などに対する追加関税案を示した。日本案は最恵国税率と既存の301条関税を差し引いて最大15%で、一部品目は除外案。公聴会は2027年1月25日予定で、関税の発動決定ではない。',
+    body: '米通商代表部は通商法301条に基づく14件の調査で追加関税案を公表。日本案は既存税率などを差し引いて最大15％で、公聴会は2027年1月25日予定。12月3日の台湾向け官報では、232条の関税対象の半導体を除外案に明記し、意見を1月5日まで募集。いずれも発動決定ではない。',
     source: '米通商代表部 発表',
     sourceUrl: 'https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural',
     sourceTier: 'primary',
