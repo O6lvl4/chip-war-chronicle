@@ -44,7 +44,7 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
   {
     id: 'si-193', threadId: 'si', date: '2026-12-04', weight: 2,
     title: 'TSMC、米アリゾナ州で第5工場の起工式、南キャンパスも披露',
-    body: 'TSMCは米アリゾナ州フェニックスの先端半導体第5工場の起工式を行い、拡張する南キャンパスを披露した。南北の敷地は合わせて約2000エーカーで、4nm、3nm、2nm、A14世代の製造と先端パッケージを計画している。第5工場単体の量産開始時期は発表していない。',
+    body: 'TSMCは米アリゾナ州で先端半導体第5工場の起工式を行い、南キャンパスを披露した。南北の敷地は計約2000エーカーで、先端プロセスと先端パッケージを計画する。AMDは同日、アリゾナのA14プロセスを将来の高性能計算向け製品に採用する計画を公表した。',
     source: 'TSMC 公式発表',
     sourceUrl: 'https://pr.tsmc.com/english/news/3358',
     sourceTier: 'primary',
