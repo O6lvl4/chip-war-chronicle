@@ -275,8 +275,8 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
   },
   {
     id: 'mm-225', threadId: 'mm', date: '2026-12-04', weight: 2,
-    title: 'NVIDIA、四半期報告書の提出遅延をSECに届け出',
-    body: 'NVIDIAは10月25日までの四半期報告書（10-Q）を期限内に提出できないと届け出た。独立取締役の監督下で輸出管理規則に違反があったかを調べており、台湾での規制対象製品の一部出荷も再検証中。違反の認定や確定決算の訂正ではない。',
+    title: 'NVIDIA、四半期報告書の提出遅延と内部統制の重大な不備を届け出',
+    body: 'NVIDIAは四半期報告書の提出遅延をSECに届け出た。財務報告の内部統制に重大な不備を特定し、従来の有効性評価には依拠できないとした。不備による公表済み連結財務諸表の誤りは生じていないと説明。輸出管理違反の有無は調査中で、台湾での一部出荷も再検証している。',
     source: 'NVIDIA 米SEC提出書類（Form 12b-25）',
     sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm',
     sourceTier: 'primary',

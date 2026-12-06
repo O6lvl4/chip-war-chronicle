@@ -273,4 +273,12 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-199', threadId: 'pr', date: '2026-12-05', weight: 2,
+    title: '英量子調達の第1段階にRigetti UK、契約上限850万ポンド',
+    body: 'Rigetti UKは、Innovate UKが運営する英政府の量子調達事業ProQureの第1段階に選ばれたと発表した。契約額は2年間で最大850万ポンド。超伝導チップレットを使う108量子ビットの試験機を納入し、システムの大規模化を検証する計画。',
+    source: 'Rigetti 公式発表',
+    sourceUrl: 'https://investors.rigetti.com/news-releases/news-release-details/rigetti-wins-uk-government-contract-deliver-full-stack-quantum',
+    sourceTier: 'primary',
+  },
 ];
