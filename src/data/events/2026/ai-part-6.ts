@@ -41,4 +41,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://www.trendforce.com/presscenter/news/20261204-13338.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-301', threadId: 'ai', date: '2026-12-07', weight: 2,
+    title: 'Cerebras、ブラジル初のAI推論拠点で合意 当初は32.5MW',
+    body: '米Cerebrasは、同社でブラジル初となるAI推論設備をScala Data Centersが受け入れる契約を発表した。設置先はサンパウロ都市圏のTamboréキャンパスで、当初の設備向け電力容量は32.5MW。稼働開始日や設置する半導体の台数は発表していない。',
+    source: 'Cerebras 公式発表',
+    sourceUrl: 'https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil',
+    sourceTier: 'primary',
+  },
 ];

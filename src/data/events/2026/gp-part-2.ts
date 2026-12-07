@@ -209,4 +209,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-139', threadId: 'gp', date: '2026-12-06', weight: 2,
+    title: 'JMIC、オマーン湾の商船向け脅威水準を引き上げ',
+    body: '合同海事情報センター（JMIC）は12月6日付の勧告で、UAE東岸沖でタンカーの被害報告が相次いだことを受け、オマーン湾の商船向け脅威水準をSUBSTANTIALに引き上げた。ホルムズ海峡はSEVEREに据え置いた。海峡や港の閉鎖を発表したものではない。',
+    source: 'JMIC 海事勧告（UKMTO掲載）',
+    sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf?rev=db37b84ffda541dc9bc44b51d68fb6d6#page=6',
+    sourceTier: 'primary',
+  },
 ];
