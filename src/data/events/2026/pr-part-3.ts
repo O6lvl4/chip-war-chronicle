@@ -9,4 +9,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-202', threadId: 'pr', date: '2026-12-07', weight: 2,
+    title: '米下院2委員会、NVIDIA法務責任者の宣誓聴取録を公表',
+    body: '米下院の中国特別委員会と外交委員会の委員長は、12月2日に宣誓のうえで行ったNVIDIAのティム・テター法務責任者の聴取録を公表した。輸出管理の社内手続きや対中輸出の対応が論点。委員長らはさらなる調査を求めたが、新規規則や違反認定の公表ではない。',
+    source: '米下院中国特別委員会',
+    sourceUrl: 'https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview',
+    sourceTier: 'primary',
+  },
 ];

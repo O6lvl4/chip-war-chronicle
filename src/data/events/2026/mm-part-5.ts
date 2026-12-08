@@ -25,4 +25,28 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&response=json&type=ALLBUT0999',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-230', threadId: 'mm', date: '2026-12-08', weight: 2,
+    title: '日本の7〜9月期実質GDP、年率0.8%減に下方改定',
+    body: '内閣府の2次速報で日本の7〜9月期実質GDPは季節調整済み前期比0.2%減、年率0.8%減。1次速報の年率0.1%減から下方改定された。民間企業設備は前期比1.8%増、財貨・サービスの輸出は同0.9%減となった。',
+    source: '内閣府経済社会総合研究所',
+    sourceUrl: 'https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/2026/qe263_2/pdf/gaiyou2632.pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-231', threadId: 'mm', date: '2026-12-08', weight: 2,
+    title: 'Synopsys、四半期売上26.12億ドル 通期は前年比約39%増',
+    body: '半導体設計ソフトのSynopsysは2026年度第4四半期の売上を26.12億ドル、前年同期22.55億ドルと発表。通期売上は約39%増の97.74億ドルで、うちAnsysの寄与は30.30億ドル。期末の受注残高は約140億ドルだった。',
+    source: 'Synopsys 決算発表',
+    sourceUrl: 'https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-232', threadId: 'mm', date: '2026-12-08', weight: 2,
+    title: '中国の11月の集積回路輸出額は122.5%増、機電商会の集計',
+    body: '中国機電産品進出口商会の11月集計では、中国の集積回路輸出額は前年同月比122.5%増、輸入額は71.2%増の660.7億ドル。機電製品全体の輸出は40%増の2879.7億ドル。いずれも米ドルベースの金額で、数量の伸びとは異なる。',
+    source: '中国機電産品進出口商会 月次集計',
+    sourceUrl: 'https://www.cccme.org.cn/model5-1/news/details.aspx?classid=3AFFFDC5D50285DC&id=340D1A2E8FF07C6C76C73A18C0CC3BA4&xgid=F868932F64EB7AAF',
+    sourceTier: 'primary',
+  },
 ];

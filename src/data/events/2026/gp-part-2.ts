@@ -202,6 +202,14 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'gp-140', threadId: 'gp', date: '2026-12-01', weight: 2,
+    title: '中国・ASEAN自由貿易協定の改定議定書が発効',
+    body: '中国とASEANの自由貿易協定を更新する3.0改定議定書が発効した。供給網の連結性、デジタル経済などを扱う規定を加える。発効時点で手続きが完了していない締約国への適用は、必要な国内手続きを終え通知してから60日後となる。',
+    source: 'ASEAN・中国共同声明／改定議定書',
+    sourceUrl: 'https://asean.org/wp-content/uploads/2026/11/FINAL-ASEAN-China-Joint-Statement-on-Commemorating-the-5th-Anniversary-of-the-Establishment-of-the-ASEAN-China-CSP.pdf#page=4',
+    sourceTier: 'primary',
+  },
+  {
     id: 'gp-138', threadId: 'gp', date: '2026-12-02', weight: 1,
     title: 'UKMTO、ホルムズ海峡を航行中のLNGタンカーの被害を確認',
     body: '英国海上貿易機関（UKMTO）は、ホルムズ海峡を出る途中のLNGタンカーが被害を受けたとの報告を確認した。乗組員は無事と伝えられ、船体への被害の程度と環境への影響は公表時点で不明。UKMTOは船舶に慎重な航行を求めた。',
