@@ -274,6 +274,14 @@ export const EVENTS_2026_PR_PART_2: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-201', threadId: 'pr', date: '2026-12-03', weight: 2,
+    title: '米エネルギー省、SiC・GaN電力半導体に2080万ドルの資金支援',
+    body: '米エネルギー省は、産学連携拠点PowerAmericaを通じて24件の事業に計2080万ドルを支援すると公表した。炭化ケイ素（SiC）と窒化ガリウム（GaN）を用いる電力半導体の開発や商用化を支え、輸送機器、産業機器、データセンターや送配電設備などでの普及を目指す。',
+    source: '米エネルギー省 公式発表',
+    sourceUrl: 'https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-and-industry-partners-launch-208',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-199', threadId: 'pr', date: '2026-12-05', weight: 2,
     title: '英量子調達の第1段階にRigetti UK、契約上限850万ポンド',
     body: 'Rigetti UKは、Innovate UKが運営する英政府の量子調達事業ProQureの第1段階に選ばれたと発表した。契約額は2年間で最大850万ポンド。超伝導チップレットを使う108量子ビットの試験機を納入し、システムの大規模化を検証する計画。',

@@ -177,4 +177,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www5.cao.go.jp/keizai1/yokihoushin/r9_yosanhensei.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-74', threadId: 'jp', date: '2026-12-07', weight: 2,
+    title: '政府の推進会議、AI・デジタル改革の中間整理を決定',
+    body: '政府のAI・デジタル改革推進会議は、AIを前提とする規制・制度の見直しと社会実装の加速策をまとめた中間整理を決定した。公的支援を受ける半導体・GX関連施設などの大規模建設事業で、BIM/CIM（建設情報モデル）やAI施工管理を要件とする方針を盛り込んだ。',
+    source: 'デジタル庁 AI・デジタル改革推進会議 決定資料',
+    sourceUrl: 'https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03da50b9-b871-4a47-bfd3-0ac2fc9b21a3/1ad561b4/20261207_meeting_ai-digital_decision-doc_01.pdf',
+    sourceTier: 'primary',
+  },
 ];

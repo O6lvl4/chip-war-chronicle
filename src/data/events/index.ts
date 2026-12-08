@@ -54,6 +54,7 @@ import { EVENTS_2026_SI_PART_3 } from './2026/si-part-3';
 import { EVENTS_2026_SI_PART_4 } from './2026/si-part-4';
 import { EVENTS_2026_PR } from './2026/pr';
 import { EVENTS_2026_PR_PART_2 } from './2026/pr-part-2';
+import { EVENTS_2026_PR_PART_3 } from './2026/pr-part-3';
 import { EVENTS_2026_GP } from './2026/gp';
 import { EVENTS_2026_GP_PART_2 } from './2026/gp-part-2';
 import { EVENTS_2026_AI } from './2026/ai';
@@ -66,6 +67,7 @@ import { EVENTS_2026_MM } from './2026/mm';
 import { EVENTS_2026_MM_PART_2 } from './2026/mm-part-2';
 import { EVENTS_2026_MM_PART_3 } from './2026/mm-part-3';
 import { EVENTS_2026_MM_PART_4 } from './2026/mm-part-4';
+import { EVENTS_2026_MM_PART_5 } from './2026/mm-part-5';
 import { EVENTS_2026_JP } from './2026/jp';
 
 export const EVENTS: TimelineEvent[] = [
@@ -123,6 +125,7 @@ export const EVENTS: TimelineEvent[] = [
   ...EVENTS_2026_SI_PART_4,
   ...EVENTS_2026_PR,
   ...EVENTS_2026_PR_PART_2,
+  ...EVENTS_2026_PR_PART_3,
   ...EVENTS_2026_GP,
   ...EVENTS_2026_GP_PART_2,
   ...EVENTS_2026_AI,
@@ -135,5 +138,6 @@ export const EVENTS: TimelineEvent[] = [
   ...EVENTS_2026_MM_PART_2,
   ...EVENTS_2026_MM_PART_3,
   ...EVENTS_2026_MM_PART_4,
+  ...EVENTS_2026_MM_PART_5,
   ...EVENTS_2026_JP,
 ];

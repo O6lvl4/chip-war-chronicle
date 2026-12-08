@@ -281,4 +281,12 @@ export const EVENTS_2026_MM_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-226', threadId: 'mm', date: '2026-12-04', weight: 2,
+    title: '米11月雇用は6000人減、半導体・電子部品製造は3000人増',
+    body: '米労働統計局によると、11月の非農業部門雇用者数は前月比6000人減とほぼ横ばいで、失業率は4.0%だった。製造業の雇用は1万3000人増え、半導体・その他電子部品製造は3000人増。9月と10月の雇用増加数は合計7万8000人下方修正された。',
+    source: '米労働統計局 雇用統計',
+    sourceUrl: 'https://www.bls.gov/news.release/archives/empsit_12042026.htm',
+    sourceTier: 'primary',
+  },
 ];
