@@ -17,4 +17,20 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-203', threadId: 'undefined', date: '2026-12-08', weight: 2,
+    title: '米司法省、対中AIサーバー違法転送の疑いで差替起訴状を公開',
+    body: '米ニューヨーク南部地区連邦検察は、輸出管理の対象となるNVIDIA技術搭載サーバーを中国へ違法に転送する共謀などを巡り、3人を訴追した差替起訴状の公開を発表した。起訴状の主張であり、有罪が確定したわけではない。',
+    source: '米司法省・ニューヨーク南部地区連邦検察',
+    sourceUrl: 'https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'pr-204', threadId: 'undefined', date: '2026-12-08', weight: 2,
+    title: 'EU、豪州Nolansレアアース事業を戦略案件に認定',
+    body: '欧州委員会は重要原材料法（CRMA）に基づき、Arafura Rare Earthsの豪州Nolans事業に戦略プロジェクトの地位を付与した。永久磁石向けの重要原材料の調達先を広げる狙いで、認定は今回の資金交付や操業開始を意味しない。',
+    source: '欧州委員会',
+    sourceUrl: 'https://single-market-economy.ec.europa.eu/news/eu-grants-crma-strategic-project-status-australias-arafura-rare-earths-2026-12-08_en',
+    sourceTier: 'primary',
+  },
 ];

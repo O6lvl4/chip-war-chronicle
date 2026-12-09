@@ -49,4 +49,28 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.cccme.org.cn/model5-1/news/details.aspx?classid=3AFFFDC5D50285DC&id=340D1A2E8FF07C6C76C73A18C0CC3BA4&xgid=F868932F64EB7AAF',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-233', threadId: 'undefined', date: '2026-12-09', weight: 3,
+    title: '米FRB、政策金利を0.25ポイント引き上げ4.00〜4.25%に',
+    body: '米連邦公開市場委員会（FOMC）は政策金利の誘導目標を4.00〜4.25%とし、0.25ポイント引き上げた。声明はインフレがなお高い一方、設備投資は堅調とした。声明の公表は12対0で承認された。',
+    source: 'FRB FOMC声明',
+    sourceUrl: 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-234', threadId: 'undefined', date: '2026-12-09', weight: 2,
+    title: '台湾の11月集積回路輸出額は56.6%増の320.36億ドル',
+    body: '台湾財政部の速報で、11月の集積回路輸出額は前年同月比56.6%増の320.36億米ドル、輸出総額の34.5%だった。輸出全体は44.8%増の927.3億米ドル、半導体設備の輸入額は39.5%増の52.14億米ドルだった。',
+    source: '台湾財政部 11月貿易統計速報・付表',
+    sourceUrl: 'https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-235', threadId: 'undefined', date: '2026-12-09', weight: 2,
+    title: 'SEMI、世界の半導体製造装置売上を2028年2790億ドルと予測',
+    body: 'SEMIがSEMICON Japanで年末予測を公表。装置メーカーによる世界売上高は2026年に前年比35.1%増の1820億ドル、2027年に2400億ドル、2028年に2790億ドルと予測した。前工程のほか、AI用半導体の需要を背景にテスト・実装装置の成長も見込む。',
+    source: 'SEMI 年末市場予測',
+    sourceUrl: 'https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports',
+    sourceTier: 'primary',
+  },
 ];
