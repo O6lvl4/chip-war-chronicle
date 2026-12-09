@@ -65,4 +65,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://www.minimax.io/blog/mflashkv-open',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-304', threadId: 'undefined', date: '2026-12-07', weight: 2,
+    title: 'CoreWeave、2027年までの受注残に向け95億ドル超の資金策を公表',
+    body: 'CoreWeaveは、AIクラウドの契約済み需要に対応する資金策として、30億ドルの株式・ワラント募集の条件決定、43億ドルの引出型融資枠の条件決定などを発表した。95億ドル超は既調達の約6.5億ドルや今後見込む15億ドル超の顧客前払いも含む。同日時点ですべての着金を確認したわけではない。',
+    source: 'CoreWeave IR',
+    sourceUrl: 'https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/',
+    sourceTier: 'primary',
+  },
 ];
