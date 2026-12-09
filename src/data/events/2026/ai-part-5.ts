@@ -282,11 +282,11 @@ export const EVENTS_2026_AI_PART_5: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
-    id: 'ai-295', threadId: 'ai', date: '2026-12-02', weight: 2,
-    title: 'Ai2、画面を見てウェブを操作するMolmoWeb 2の重み・学習コードを公開',
-    body: 'Ai2はブラウザー画面を入力とするウェブ操作モデルMolmoWeb 2を公開した。重み、学習データ、学習コードを配布し、4Bと9Bの重みをApache 2.0で公開。Ai2の報告では、27B版のOnline-Mind2Web成功率は強化学習前の64.8％から75.3％に上昇した。',
-    source: 'Ai2',
-    sourceUrl: 'https://allenai.org/blog/molmoweb2',
+    id: 'ai-303', threadId: 'ai', date: '2026-12-01', weight: 2,
+    title: 'Hut 8、約200MWのAI設備で18年・72億ドルの賃貸契約',
+    body: 'Hut 8は非公表のAIモデル開発企業と18年・基本期間72億ドルの設備賃貸契約を締結した。既に通電・系統接続済みの約200MWを使い、自社施工による設備整備を2027年4〜6月期に完了させる目標。Beacon Pointの契約とは別件。',
+    source: 'Hut 8 SEC提出資料',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm',
     sourceTier: 'primary',
   },
 ];
