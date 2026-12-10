@@ -73,4 +73,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-305', threadId: 'ai', date: '2026-12-08', weight: 2,
+    title: 'Meta、Muse Ember 1.1を提供開始 従来版よりAPI単価を30％引き下げ',
+    body: 'Metaは小型マルチモーダルモデルMuse Ember 1.1をMuse CodeとMeta Model APIで提供開始した。12月15日まで無料とし、その後は100万トークン当たり入力0.07ドル、出力0.35ドル。いずれも従来版より30％低い価格。',
+    source: 'Meta Research 公式発表',
+    sourceUrl: 'https://research.meta.ai/blog/muse-ember-1-1',
+    sourceTier: 'primary',
+  },
 ];

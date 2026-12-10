@@ -73,4 +73,28 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-236', threadId: 'mm', date: '2026-12-09', weight: 2,
+    title: 'Broadcom、四半期のAI半導体売上が245％増の223億ドル',
+    body: 'Broadcomの11月1日までの四半期売上は354.42億ドルで前年同期比97％増。うちAI半導体売上は223億ドルで245％増だった。通期の連結売上は1,065.31億ドル。会社が示した次四半期のAI半導体売上260億ドルは見通し。',
+    source: 'Broadcom 決算発表（SEC提出資料）',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-237', threadId: 'mm', date: '2026-12-09', weight: 2,
+    title: 'NVIDIA、遅れていた四半期報告書を提出 台湾向け出荷の確認を継続',
+    body: 'NVIDIAは10月25日までの四半期報告書をSECに提出した。規制対象製品について、1顧客に関係する台湾への一部出荷が米輸出規則に適合していたか確認を続けている。違反の確定ではなく、違反があれば自己申告し、罰金が重大な額になり得るとした。',
+    source: 'NVIDIA Form 10-Q（SEC）',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-238', threadId: 'mm', date: '2026-12-10', weight: 2,
+    title: 'TSMC、11月売上が前年同月比63.5％増の5,619.1億台湾ドル',
+    body: 'TSMCの11月の連結売上高は5,619.1億台湾ドルで、前年同月に比べ63.5％増えた一方、10月からは4.3％減った。1月から11月までの累計売上高は5兆475.2億台湾ドルで、前年同期を45.3％上回った。',
+    source: 'TSMC 11月月次売上発表',
+    sourceUrl: 'https://pr.tsmc.com/english/news/3361',
+    sourceTier: 'primary',
+  },
 ];
