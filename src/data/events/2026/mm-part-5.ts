@@ -97,4 +97,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://pr.tsmc.com/english/news/3361',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-239', threadId: 'mm', date: '2026-12-11', weight: 2,
+    title: '日経平均、2249円安の5万7564円61銭で引け',
+    body: '日経平均株価は5万7564円61銭で取引を終え、前日終値の5万9814円04銭から2249円43銭（3.76％）下落した。11日の始値は5万8816円42銭、安値は5万7559円83銭。指数算出元の日本経済新聞社の日次データで確認。',
+    source: '日本経済新聞社 日経平均プロフィル',
+    sourceUrl: 'https://indexes.nikkei.co.jp/nkave/archives/data',
+    sourceTier: 'primary',
+  },
 ];

@@ -81,4 +81,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://research.meta.ai/blog/muse-ember-1-1',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-306', threadId: 'ai', date: '2026-12-10', weight: 2,
+    title: 'SOAR AI、米オハイオでAI向け38MWの追加供給計画を発表',
+    body: 'SOAR AIはオハイオ州の拠点で、既存の顧客注文を支える25MWとは別に、約38MWのIT設備容量を2027年4〜6月に提供できる見通しを発表した。追加分の顧客契約の成立や、GPU設備の稼働を発表したものではない。',
+    source: 'SOAR AI 公式発表',
+    sourceUrl: 'https://www.globenewswire.com/fr/news-release/2026/12/10/3419062/0/en/soar-ai-expects-next-38-mw-of-ai-capacity-at-ohio-campus-to-be-available-in-second-quarter-2027.html',
+    sourceTier: 'primary',
+  },
 ];

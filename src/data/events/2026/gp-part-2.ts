@@ -233,4 +233,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://presse.economie.gouv.fr/critical-minerals-france-concludes-one-year-of-work-with-g7-to-accelerate-securing-supply-chains/',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-142', threadId: 'gp', date: '2026-12-09', weight: 2,
+    title: 'カナダ、重要鉱物の供給網で13か国と35件の新規連携・投資を発表',
+    body: 'カナダ天然資源省が13か国との新たな連携・投資35件を発表した。長期供給・引取契約や企業間提携などを含み、カナダ国内の重要鉱物事業16件を支える。157億カナダドルは対象事業の規模で、今回の支出や確定投資額ではない。',
+    source: 'カナダ天然資源省 報道発表',
+    sourceUrl: 'https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-r.html',
+    sourceTier: 'primary',
+  },
 ];

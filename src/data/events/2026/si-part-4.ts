@@ -42,6 +42,14 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-206', threadId: 'si', date: '2026-12-03', weight: 2,
+    title: 'ディスコ、300mm SiCウェーハの研磨・切り出し装置を開発',
+    body: 'ディスコが直径300mmの炭化ケイ素（SiC）ウェーハに対応する研磨装置DAP8161と、インゴットからウェーハを切り出すレーザー装置DKL7460を開発した。試験加工の受付を開始し、受注開始は2027年4月ごろを予定する。',
+    source: 'ディスコ 製品・技術情報',
+    sourceUrl: 'https://www-hq.disco.co.jp/jp/news/corp/20261203.html',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-193', threadId: 'si', date: '2026-12-04', weight: 2,
     title: 'TSMC、米アリゾナ州で第5工場の起工式、南キャンパスも披露',
     body: 'TSMCは米アリゾナ州で先端半導体第5工場の起工式を行い、南キャンパスを披露した。南北の敷地は計約2000エーカーで、先端プロセスと先端パッケージを計画する。AMDは同日、アリゾナのA14プロセスを将来の高性能計算向け製品に採用する計画を公表した。',
