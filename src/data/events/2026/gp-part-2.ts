@@ -225,4 +225,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf?rev=db37b84ffda541dc9bc44b51d68fb6d6#page=6',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-141', threadId: 'gp', date: '2026-12-09', weight: 2,
+    title: 'G7など、ガリウムとタングステンの調達先分散目標を設定',
+    body: 'フランスが主催した重要鉱物担当相会合で、G7と参加国は域外の単一供給元への依存を2035年までにガリウムで50％、タングステンで30％に抑える目標を設定。フランス政府によると現状はそれぞれ90％超と約50％で、鉱山・精製への投資や再資源化を進める。',
+    source: 'フランス経済・財務省 発表',
+    sourceUrl: 'https://presse.economie.gouv.fr/critical-minerals-france-concludes-one-year-of-work-with-g7-to-accelerate-securing-supply-chains/',
+    sourceTier: 'primary',
+  },
 ];

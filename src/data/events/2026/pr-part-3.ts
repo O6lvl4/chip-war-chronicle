@@ -33,4 +33,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://single-market-economy.ec.europa.eu/news/eu-grants-crma-strategic-project-status-australias-arafura-rare-earths-2026-12-08_en',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-205', threadId: 'pr', date: '2026-12-08', weight: 2,
+    title: '米下院軍事委員長、先端チップ輸出の許可を求める国防権限法案を公表',
+    body: '米下院軍事委員長は2027会計年度の国防権限法案の下院版を公表した。第10321条は懸念国に所在する企業などへの対象ICの輸出・再輸出等に個別の許可を求める。第10323条は半導体製造装置の管理に関する各国との調整を盛り込む。下院版の法案であり、成立・発効ではない。',
+    source: '米下院規則委員会 H.R.11244 公開法案',
+    sourceUrl: 'https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf',
+    sourceTier: 'primary',
+  },
 ];

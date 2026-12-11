@@ -129,4 +129,20 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.dnp.co.jp/news/detail/20178857_1587.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-204', threadId: 'si', date: '2026-12-09', weight: 2,
+    title: 'Rapidus、千歳工場向けに製造デジタルツイン統合基盤を発表',
+    body: 'Rapidusは製造シミュレーションとデジタルツインの統合基盤「Rapidus DREAM」を発表。設計と製造条件を仮想環境で検証し、北海道千歳市のIIM-1で現場データをAIとデジタルツインに戻す学習ループの構築を進めている。',
+    source: 'Rapidus 公式発表',
+    sourceUrl: 'https://www.rapidus.inc/news_topics/news-info/20261209-2/',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-205', threadId: 'si', date: '2026-12-10', weight: 2,
+    title: '住友電工、窒素極性GaNの基地局向け増幅器で400MHz帯域動作を実証',
+    body: '住友電工は、5G高度化・6G基地局向けの窒素極性GaN HEMTで、特性の変動を抑え、ウエハー面内の結晶均一性を改善したと公表。この素子を使った高周波広帯域増幅器で400MHz帯域の負荷変調動作を実証した。商用量産の開始発表ではない。',
+    source: '住友電工 公式発表',
+    sourceUrl: 'https://sumitomoelectric.com/jp/press/2026/12/prs146',
+    sourceTier: 'primary',
+  },
 ];
