@@ -41,4 +41,20 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-206', threadId: 'pr', date: '2026-12-09', weight: 2,
+    title: '欧州委、供給網の集中リスクに対応するDiversifyEU法案を発表',
+    body: '欧州委員会が供給先の偏りを調べ、関税割当や調達優遇などを選べる枠組みを提案した。反ダンピング措置などを現行より最大2か月早く発動できるようにする案と、加盟国への経済的圧力に共同で対処する案も含む。立法提案であり、発効ではない。',
+    source: '欧州委員会 IP/26/2720',
+    sourceUrl: 'https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2720/IP_26_2720_EN.pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'pr-207', threadId: 'pr', date: '2026-12-10', weight: 2,
+    title: '米下院、先端チップ管理条項を含む国防権限法案の審議手続き案を否決',
+    body: '米下院が2027会計年度国防権限法案H.R.11244と別の法案を審議するための手続き決議H.Res.1691を賛成197、反対224で否決した。先端チップ輸出に関する条項を含む国防権限法案そのものの採決ではない。',
+    source: '米下院書記官 第351号採決',
+    sourceUrl: 'https://clerk.house.gov/evs/2026/roll351',
+    sourceTier: 'primary',
+  },
 ];
