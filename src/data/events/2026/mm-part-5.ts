@@ -105,4 +105,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://indexes.nikkei.co.jp/nkave/archives/data',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-240', threadId: 'mm', date: '2026-12-11', weight: 1,
+    title: '米SOX指数、4.24％高の9167.84で引け',
+    body: 'ナスダックが算出するPHLX半導体株指数（SOX）は12月11日、前営業日の8794.95から372.89ポイント（4.24％）上昇し、9167.84で取引を終えた。12月9日の終値9228.14は下回った。数値は配当込み指数ではなく価格指数。',
+    source: 'Nasdaq／FRED',
+    sourceUrl: 'https://fred.stlouisfed.org/data/NASDAQSOX',
+    sourceTier: 'primary',
+  },
 ];

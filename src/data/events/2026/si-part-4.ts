@@ -153,4 +153,20 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://sumitomoelectric.com/jp/press/2026/12/prs146',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-207', threadId: 'si', date: '2026-12-11', weight: 1,
+    title: 'Mycronic、アジア顧客から半導体用マスク描画装置を700万〜900万ドルで受注',
+    body: 'スウェーデンのMycronicは、アジアの既存顧客から半導体用フォトマスクを作るレーザー描画装置SLXを受注したと発表した。受注額は700万〜900万米ドルで、納入は2027年第4四半期を予定する。顧客名は公表していない。',
+    source: 'Mycronic',
+    sourceUrl: 'https://www.mycronic.com/product-areas/photomask-equipment/press-releases/mycronic-receives-order-for-an-slx-mask-writer20/',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-208', threadId: 'si', date: '2026-12-11', weight: 2,
+    title: '富士フイルム・伊藤忠・印Shilpa、半導体用高純度薬品の供給検討で覚書',
+    body: 'インドのShilpa Pharma Lifesciencesは、富士フイルムと伊藤忠商事と半導体工程向け高純度薬品などの供給を検討する覚書を結んだと発表した。初期期間は1年で法的拘束力と資金拠出義務はなく、実際の供給には製品認定と正式契約が必要。',
+    source: 'Shilpa Medicare（NSE提出資料）',
+    sourceUrl: 'https://nsearchives.nseindia.in/corporate/SHILPAMED_11122026103830_Intimation_PR.pdf',
+    sourceTier: 'primary',
+  },
 ];
