@@ -185,4 +185,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03da50b9-b871-4a47-bfd3-0ac2fc9b21a3/1ad561b4/20261207_meeting_ai-digital_decision-doc_01.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-75', threadId: 'jp', date: '2026-12-09', weight: 2,
+    title: 'JOGMEC法改正が成立、金属再生資源からの抽出事業を出資・保証対象に',
+    body: '参議院本会議がJOGMEC法改正案を可決し、改正法が成立した。国内外で金属再生資源から原材料に使える金属を抽出する事業を、機構の出資・債務保証の対象に加える。主な規定は公布から3か月以内で政令が定める日に施行する。',
+    source: '衆議院・議案審議経過',
+    sourceUrl: 'https://www.shugiin.go.jp/internet/itdb_gian.nsf/HTML/gian/keika/1DE351E.htm',
+    sourceTier: 'primary',
+  },
 ];

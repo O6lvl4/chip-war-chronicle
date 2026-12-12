@@ -89,4 +89,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://www.globenewswire.com/fr/news-release/2026/12/10/3419062/0/en/soar-ai-expects-next-38-mw-of-ai-capacity-at-ohio-campus-to-be-available-in-second-quarter-2027.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-307', threadId: 'ai', date: '2026-12-11', weight: 2,
+    title: 'OpenAI、GPT-6.3 AstraをAPIで提供開始 音声入力と長時間推論を追加',
+    body: 'OpenAIはGPT-6.3 AstraをResponses APIとChat Completions APIで提供開始した。Responses APIでは音声を直接入力でき、動画理解ツールにも対応する。1回の処理を最長24時間続けられる推論機能はベータとして発表した。',
+    source: 'OpenAI API Changelog',
+    sourceUrl: 'https://developers.openai.com/api/docs/changelog',
+    sourceTier: 'primary',
+  },
 ];

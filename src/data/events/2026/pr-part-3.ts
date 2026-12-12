@@ -42,6 +42,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-208', threadId: 'pr', date: '2026-12-08', weight: 2,
+    title: '欧州委、タングステンなどEU域外の重要原材料19事業を戦略案件に選定',
+    body: '欧州委員会は重要原材料法に基づき、EU域外と海外領土の戦略案件19件を、要件を満たした68件の申請から選定した。対象にはカナダのタングステンなどが含まれる。資金調達や買い手探しを支援する枠組みで、個別の融資決定や生産開始の発表ではない。',
+    source: '欧州委員会',
+    sourceUrl: 'https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2712/IP_26_2712_EN.pdf',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-206', threadId: 'pr', date: '2026-12-09', weight: 2,
     title: '欧州委、供給網の集中リスクに対応するDiversifyEU法案を発表',
     body: '欧州委員会が供給先の偏りを調べ、関税割当や調達優遇などを選べる枠組みを提案した。反ダンピング措置などを現行より最大2か月早く発動できるようにする案と、加盟国への経済的圧力に共同で対処する案も含む。立法提案であり、発効ではない。',
