@@ -154,6 +154,14 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-209', threadId: 'si', date: '2026-12-10', weight: 2,
+    title: 'Micron、車載向けLPDDR6のサンプル提供を開始',
+    body: 'Micronは、車載グレードのLPDDR6を一部の協業先にサンプル提供していると発表した。車載カメラやセンサーのデータ処理、運転支援、車内システムなどを想定し、プラットフォームでの評価と開発に供する。量産開始は発表していない。',
+    source: 'Micron 公式発表',
+    sourceUrl: 'https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-207', threadId: 'si', date: '2026-12-11', weight: 1,
     title: 'Mycronic、アジア顧客から半導体用マスク描画装置を700万〜900万ドルで受注',
     body: 'スウェーデンのMycronicは、アジアの既存顧客から半導体用フォトマスクを作るレーザー描画装置SLXを受注したと発表した。受注額は700万〜900万米ドルで、納入は2027年第4四半期を予定する。顧客名は公表していない。',
