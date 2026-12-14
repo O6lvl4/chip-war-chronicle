@@ -177,4 +177,12 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://nsearchives.nseindia.in/corporate/SHILPAMED_11122026103830_Intimation_PR.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-210', threadId: 'si', date: '2026-12-11', weight: 2,
+    title: 'NXP、シンガポール合弁工場の融資で元本最大約4.8億ドルを保証',
+    body: 'NXPは米SECへの提出書類で、子会社が12月7日にシンガポール経済開発庁（EDB）と保証契約を結んだと公表した。EDBが半導体工場の建設を支援するため合弁会社VSMCに供与する融資について、NXP子会社が支払債務の40％を保証する。元本に対する保証上限は約4.8億ドルで、利息や手数料等の応分負担は別。',
+    source: 'NXP Form 8-K（米SEC）',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm',
+    sourceTier: 'primary',
+  },
 ];

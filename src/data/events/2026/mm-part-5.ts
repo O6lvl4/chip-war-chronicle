@@ -113,4 +113,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://fred.stlouisfed.org/data/NASDAQSOX',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-241', threadId: 'mm', date: '2026-12-14', weight: 2,
+    title: '米SOX指数、前取引日比3.07％安の8886.08',
+    body: 'NasdaqのPHLX半導体株指数は米国時間12月14日に8886.08となり、12月11日の終値9167.84から3.07％下落した。',
+    source: 'Nasdaq PHLX Semiconductor Sector Index',
+    sourceUrl: 'https://indexes.nasdaq.com/Index/Overview/sox',
+    sourceTier: 'primary',
+  },
 ];
