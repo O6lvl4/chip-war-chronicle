@@ -241,4 +241,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-r.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-143', threadId: 'gp', date: '2026-12-15', weight: 2,
+    title: 'G20ドーラル宣言、重要鉱物の供給網多角化と資源循環を支持',
+    body: '米国が公表したG20首脳宣言は、重要鉱物が製造業とデジタル基盤を支えると位置付け、供給網の多角化を支持。供給網リスクの認識を共有し、再資源化や都市鉱山を含む二次供給の取組を促す。備蓄量や個別事業の実施を決定したものではない。',
+    source: '米ホワイトハウス G20ドーラル宣言',
+    sourceUrl: 'https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/',
+    sourceTier: 'primary',
+  },
 ];

@@ -121,4 +121,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://indexes.nasdaq.com/Index/Overview/sox',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-242', threadId: 'mm', date: '2026-12-14', weight: 2,
+    title: 'Oracle、四半期売上221億ドル クラウド基盤は146％増',
+    body: 'Oracleの2027年度第2四半期売上は前年同期比38％増の221億ドル、クラウド基盤売上は146％増の100億ドル。設備投資の前倒しでフリーキャッシュフローは244億ドルの赤字。米テキサス州アビリーンのギガワット級AIデータセンター拠点の完成も公表した。',
+    source: 'Oracle 決算発表',
+    sourceUrl: 'https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/',
+    sourceTier: 'primary',
+  },
 ];

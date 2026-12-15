@@ -105,4 +105,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-309', threadId: 'ai', date: '2026-12-15', weight: 2,
+    title: 'NVIDIA、判断処理に特化したNemotron 3.5 Decision 8Bの重みを公開',
+    body: 'NVIDIAは、AIエージェントのツール選択、提案の確認、上位モデルや人への引き継ぎ判断に向けた80億パラメータのモデルを公開した。BF16版はOpenMDW 1.1で提供され、Hugging Faceの初回公開コミットで4分割の重みを確認できる。',
+    source: 'NVIDIA モデルカード・公開重み',
+    sourceUrl: 'https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16',
+    sourceTier: 'primary',
+  },
 ];
