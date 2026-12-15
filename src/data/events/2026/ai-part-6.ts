@@ -97,4 +97,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://developers.openai.com/api/docs/changelog',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-308', threadId: 'ai', date: '2026-12-14', weight: 2,
+    title: 'DeepSeek、V4.1 Flash 1214の重みをMITライセンスで公開',
+    body: 'DeepSeekはV4.1 Flashの1214版をウェブ・アプリ・APIに展開し、Hugging Faceで重み48分割をMITライセンスで公開した。公式の更新履歴によると、V4.1 FlashはNVIDIA製GPUとHuaweiのAscend 950DTを併用して学習。1214版では長時間のエージェント作業向けの改善を報告しており、APIのモデル名と単価は据え置き。',
+    source: 'DeepSeek公式 Hugging Face モデルリポジトリ',
+    sourceUrl: 'https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214',
+    sourceTier: 'primary',
+  },
 ];
