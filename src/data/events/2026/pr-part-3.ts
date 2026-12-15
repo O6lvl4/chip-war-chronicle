@@ -67,10 +67,10 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
   },
   {
     id: 'pr-209', threadId: 'pr', date: '2026-12-11', weight: 2,
-    title: '米BIS、量子・半導体技術の輸出管理規則を事前公開',
-    body: '米連邦官報の事前公開資料に、量子関連設備・ソフトと半導体の裏面電源供給関連技術などを対象に、世界向けに許可要件を広げるBISの暫定最終規則が掲載された。資料では官報掲載は12月15日予定、施行は掲載日とされている。',
-    source: '米連邦官報 Public Inspection・BIS',
-    sourceUrl: 'https://public-inspection.federalregister.gov/2026-25447.pdf',
+    title: '米BIS、量子・半導体技術の輸出管理規則を事前公開、15日に施行',
+    body: '米BISの暫定最終規則は12月11日に事前公開され、12月15日に連邦官報へ正式掲載され同日施行。量子関連設備・ソフトや半導体の裏面電源供給関連技術などに世界向けの許可要件を導入し、輸出管理分類番号を4件追加、4件改訂した。',
+    source: '米連邦官報・BIS（2026-25447）',
+    sourceUrl: 'https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25447.txt',
     sourceTier: 'primary',
   },
 ];
