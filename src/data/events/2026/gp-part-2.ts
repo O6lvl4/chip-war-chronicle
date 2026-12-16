@@ -249,4 +249,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-144', threadId: 'gp', date: '2026-12-15', weight: 2,
+    title: '米中首脳がドーラルで会談 中国側発表は半導体輸出拡大に言及',
+    body: '中国外務省が16日に発表した会談概要によると、トランプ米大統領は15日夜、習近平国家主席に対し、中国への半導体輸出を増やす意向を示し、両国は半導体分野で協力することで一致した。対象品目や輸出許可の変更は同発表には示されていない。',
+    source: '中国外交部 米中首脳会談発表',
+    sourceUrl: 'https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html',
+    sourceTier: 'primary',
+  },
 ];

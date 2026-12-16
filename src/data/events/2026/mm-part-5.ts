@@ -129,4 +129,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-243', threadId: 'mm', date: '2026-12-14', weight: 2,
+    title: '韓国の11月半導体輸出は過去最高の630億ドル、全輸出の51.8%',
+    body: '韓国政府の11月ICT輸出入動向によると、半導体輸出は前年同月比264.9%増の630億ドルで過去最高。韓国全体の輸出に占める比率は51.8%となり、初めて半分を超えた。政府はHBMやサーバー向けDRAMの需要拡大と汎用メモリの契約価格の強さを背景に挙げた。',
+    source: '韓国産業通商部 11月ICT輸出入動向',
+    sourceUrl: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172539/view',
+    sourceTier: 'primary',
+  },
 ];

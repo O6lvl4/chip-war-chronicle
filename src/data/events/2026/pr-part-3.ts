@@ -50,6 +50,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-210', threadId: 'pr', date: '2026-12-08', weight: 2,
+    title: '英国、AI半導体の実証基盤AIRR Foundryに980万ポンド',
+    body: '英国政府はダラム大学に置くAIRR Foundryへの980万ポンドの投資を公表した。国内企業が新しいチップや基板を実際のAI処理で試し、顧客や投資家に性能を示せる環境を整備する。既存のAI計算基盤拡張策の一部で、稼働開始の発表ではない。',
+    source: '英国 科学・イノベーション・技術省',
+    sourceUrl: 'https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-206', threadId: 'pr', date: '2026-12-09', weight: 2,
     title: '欧州委、供給網の集中リスクに対応するDiversifyEU法案を発表',
     body: '欧州委員会が供給先の偏りを調べ、関税割当や調達優遇などを選べる枠組みを提案した。反ダンピング措置などを現行より最大2か月早く発動できるようにする案と、加盟国への経済的圧力に共同で対処する案も含む。立法提案であり、発効ではない。',
@@ -71,6 +79,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     body: '米BISの暫定最終規則は12月11日に事前公開され、12月15日に連邦官報へ正式掲載され同日施行。量子関連設備・ソフトや半導体の裏面電源供給関連技術などに世界向けの許可要件を導入し、輸出管理分類番号を4件追加、4件改訂した。',
     source: '米連邦官報・BIS（2026-25447）',
     sourceUrl: 'https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25447.txt',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'pr-211', threadId: 'pr', date: '2026-12-15', weight: 2,
+    title: '米テキサス州、TSMCのブラゾス郡工場計画に計約2.61億ドルの助成を提示',
+    body: 'テキサス州知事は、TSMCのブラゾス郡での半導体工場計画に対し、州企業基金から3148万5000ドル、州半導体基金から2億3000万ドルの助成を提示したと発表。先行して公表された学校区固定資産税の優遇申請とは別の措置で、助成金の支払いや工場稼働を示すものではない。',
+    source: 'テキサス州知事室 発表',
+    sourceUrl: 'https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county',
     sourceTier: 'primary',
   },
 ];
