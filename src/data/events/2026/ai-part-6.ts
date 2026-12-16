@@ -113,4 +113,20 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-310', threadId: 'ai', date: '2026-12-16', weight: 2,
+    title: 'STMicroelectronics、AWS向けAIデータセンター用レーザーで複数年契約',
+    body: 'STはAWSの光接続基盤に向け、リン化インジウムを使った連続波レーザーの開発・供給を行う、複数年・数十億ドル規模の2件目の契約を発表した。購入代金の支払いなどに連動して権利が確定する、ST普通株最大1360万株の取得権もAWSに付与した。',
+    source: 'STMicroelectronics プレスリリース',
+    sourceUrl: 'https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-311', threadId: 'ai', date: '2026-12-16', weight: 2,
+    title: 'Google、防御向けGemini Titaniumを審査制で提供開始',
+    body: 'Googleはセキュリティ調査やインシデント対応を支援するAIモデル、Gemini Titaniumを発表。追加審査を通過したFairwind Beacon参加組織にAPIで提供し、料金は100万トークン当たり入力6ドル、出力30ドル。一般提供は開始していない。',
+    source: 'Google 公式ブログ',
+    sourceUrl: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/',
+    sourceTier: 'primary',
+  },
 ];

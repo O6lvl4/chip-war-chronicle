@@ -185,4 +185,28 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/nxpi-20261207.htm',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-211', threadId: 'si', date: '2026-12-15', weight: 2,
+    title: 'ルネサス、シャープ亀山第2工場の不動産・設備を850億円で取得へ',
+    body: 'ルネサスとシャープは、三重県亀山市にある亀山第2工場の土地・建物・付帯設備を850億円で譲渡する契約を締結した。引き渡しは2027年4月9日の予定。ルネサスは取得後、300mmウエハーによるパワー半導体の生産拠点に転用する計画で、両社は次世代技術の協業も検討する。',
+    source: 'ルネサス・シャープ 共同発表',
+    sourceUrl: 'https://www.renesas.com/ja/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-212', threadId: 'si', date: '2026-12-16', weight: 2,
+    title: 'MicronとApple、米国製メモリの購入を含む約85億ドルの提携を発表',
+    body: '両社はAppleの自社設計5Gモデム向けメモリを共同開発し、Micronのバージニア州マナサス工場で製造するメモリの購入を含む約85億ドルの直接的な資金コミットメントを発表。Micronは同工場の能力増強に10億ドル超を投じる計画で、購入額と設備投資額は別。',
+    source: 'Micron・Apple 共同発表',
+    sourceUrl: 'https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-213', threadId: 'si', date: '2026-12-16', weight: 2,
+    title: 'UMCとSilicon Box、パネル単位の先端パッケージで接続技術を実証',
+    body: '両社は次世代AI基盤などに向け、パネル単位の先端パッケージの事業化で協業すると発表した。Silicon Boxの再配線層インターポーザーに、UMCのシリコンブリッジと深溝キャパシターを組み合わせた実証に成功。量産開始の発表ではない。',
+    source: 'UMC・Silicon Box 共同発表',
+    sourceUrl: 'https://www.silicon-box.com/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration',
+    sourceTier: 'primary',
+  },
 ];
