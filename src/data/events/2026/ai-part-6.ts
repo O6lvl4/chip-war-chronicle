@@ -129,4 +129,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-312', threadId: 'ai', date: '2026-12-17', weight: 2,
+    title: 'Mistral、NVIDIAと事前学習したMistral 5 Nano・Flashの重みを公開',
+    body: 'MistralはNanoとFlashのプレビューを独自の重み公開ライセンスで公開した。Nanoは総952億・稼働67億パラメータで、モデルカードではH100またはH200を1基とする構成を示す。Flashは総4221億・稼働241億パラメータ。両モデルの文脈長は100万トークン。',
+    source: 'Hugging Face Mistral公式モデルカード（Nano）',
+    sourceUrl: 'https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview',
+    sourceTier: 'primary',
+  },
 ];

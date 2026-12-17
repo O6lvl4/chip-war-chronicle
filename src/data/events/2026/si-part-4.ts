@@ -209,4 +209,20 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.silicon-box.com/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-214', threadId: 'si', date: '2026-12-17', weight: 3,
+    title: 'TSMC、米テキサス州に2nm工場を建設する計画を発表',
+    body: 'TSMCはテキサス州ブラゾス郡に2nmウエハー工場を建設・運営する計画を発表し、設備投資総額を約226億ドルと見積もった。土地取得の手続きと専用製造装置などの発注に着手したとし、米国内で3番目の製造拠点となる。現地での量産開始は発表していない。',
+    source: 'TSMC SEC Form 6-K',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-215', threadId: 'si', date: '2026-12-17', weight: 3,
+    title: 'Micron、米ニューヨーク州のHBM先端後工程に250億ドルの投資計画',
+    body: 'Micronはニューヨーク州マーシーに自社初の米国内HBM先端パッケージ拠点を建設するため、250億ドルを投じる計画を発表。新施設でのHBM生産を2031年から見込み、それに先立ちWolfspeed既存施設の一部を借り、2028年までに研究開発・小規模試作ラインを設ける。',
+    source: 'Micron プレスリリース',
+    sourceUrl: 'https://micron.gcs-web.com/node/51301/pdf',
+    sourceTier: 'primary',
+  },
 ];
