@@ -137,4 +137,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172539/view',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-244', threadId: 'mm', date: '2026-12-17', weight: 2,
+    title: 'Micron、四半期売上636.13億ドルで過去最高',
+    body: 'Micronの2027年度第1四半期（12月3日まで）の売上は636.13億ドルで、前四半期の542.29億ドル、前年同期の136.43億ドルを上回った。GAAP純利益は472.11億ドル。クラウドメモリー部門の売上は209.09億ドルで、前年同期は52.84億ドルだった。',
+    source: 'Micron SEC Form 8-K Exhibit 99.1',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm',
+    sourceTier: 'primary',
+  },
 ];

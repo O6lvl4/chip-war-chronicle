@@ -257,4 +257,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-145', threadId: 'gp', date: '2026-12-16', weight: 2,
+    title: '日台の窓口機関、経済枠組み協定と産業協力の覚書に署名',
+    body: '東京で開かれた第50回日台経済貿易会議で、日本台湾交流協会と台湾日本関係協会が経済枠組み協定と、税関協力・産業協力案件の促進に関する二つの覚書に署名した。台湾外交部は半導体・AI分野での具体的な協力を期待すると表明した。',
+    source: '台湾外交部 発表',
+    sourceUrl: 'https://www.mofa.gov.tw/News_Content.aspx?n=97&s=123633&sms=75',
+    sourceTier: 'primary',
+  },
 ];

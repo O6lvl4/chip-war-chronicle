@@ -89,4 +89,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-212', threadId: 'pr', date: '2026-12-17', weight: 2,
+    title: '米上院銀行委、先端半導体の輸出管理を巡り商務長官から証言',
+    body: '米上院銀行委員会が輸出管理の監督公聴会を開き、ラトニック商務長官の書面証言を公開した。長官は、先端半導体を対象に2025年5月と2026年11月に規則を強化したと説明。証言は既存措置の説明であり、この公聴会で新たな輸出規則が発効したわけではない。',
+    source: '米上院銀行委員会 公聴会資料',
+    sourceUrl: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/',
+    sourceTier: 'primary',
+  },
 ];
