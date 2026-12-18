@@ -145,4 +145,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-245', threadId: 'mm', date: '2026-12-18', weight: 3,
+    title: '日銀、政策金利を1.5％程度に引き上げると決定',
+    body: '日本銀行は金融政策決定会合で賛成7・反対2により、無担保コール翌日物を1.5％程度で推移させる方針に変更。補完当座預金制度の適用利率も1.5％、基準貸付利率は1.75％に変更する。いずれも翌営業日の12月21日から適用。',
+    source: '日本銀行 金融市場調節方針',
+    sourceUrl: 'https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf',
+    sourceTier: 'primary',
+  },
 ];
