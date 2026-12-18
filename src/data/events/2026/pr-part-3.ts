@@ -97,4 +97,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-213', threadId: 'pr', date: '2026-12-18', weight: 2,
+    title: '米BIS、先端計算向け品目の迂回などを理由に47主体を輸出管理リストへ追加',
+    body: '米BISは日本・台湾など12の仕向地にまたがる47主体をエンティティーリストへ追加し、既存3項目も修正。先端計算向け品目の迂回に関与したとする主体などが対象。最終規則は12月18日発効、官報正式掲載は22日予定とされた。',
+    source: '米連邦官報 公開閲覧版',
+    sourceUrl: 'https://public-inspection.federalregister.gov/2026-26009.pdf',
+    sourceTier: 'primary',
+  },
 ];

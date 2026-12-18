@@ -210,6 +210,14 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-216', threadId: 'si', date: '2026-12-16', weight: 2,
+    title: 'Samsung、米テキサス州の半導体投資を最大1,330億ドルに拡大へ',
+    body: 'Samsungは既発表の370億ドル超からテキサス州での半導体投資計画を最大1,330億ドルに拡大すると公表。うち約750億ドルをテイラーの新規3工場に充て、2nm以下のロジックやHBM用ベースダイ、先端パッケージを対象にする。',
+    source: 'Samsung Semiconductor',
+    sourceUrl: 'https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-214', threadId: 'si', date: '2026-12-17', weight: 3,
     title: 'TSMC、米テキサス州に2nm工場を建設する計画を発表',
     body: 'TSMCはテキサス州ブラゾス郡に2nmウエハー工場を建設・運営する計画を発表し、設備投資総額を約226億ドルと見積もった。土地取得の手続きと専用製造装置などの発注に着手したとし、米国内で3番目の製造拠点となる。現地での量産開始は発表していない。',
@@ -223,6 +231,22 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     body: 'Micronはニューヨーク州マーシーに自社初の米国内HBM先端パッケージ拠点を建設するため、250億ドルを投じる計画を発表。新施設でのHBM生産を2031年から見込み、それに先立ちWolfspeed既存施設の一部を借り、2028年までに研究開発・小規模試作ラインを設ける。',
     source: 'Micron プレスリリース',
     sourceUrl: 'https://micron.gcs-web.com/node/51301/pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-217', threadId: 'si', date: '2026-12-17', weight: 2,
+    title: 'MicronとWolfspeed、先端パッケージで6億ドルの協業を発表',
+    body: '両社は300mm SiCを使う先端パッケージ向け技術の共同開発を発表。6億ドルの取引にはMicronによる2億ドルの出資と、ニューヨーク州の既存クリーンルーム・工場用地の賃貸契約を含む。発表時点では取引完了前。',
+    source: 'Wolfspeed IR',
+    sourceUrl: 'https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-218', threadId: 'si', date: '2026-12-18', weight: 2,
+    title: 'ルネサス、米PLMソフト企業Arasを22.5億ドルで買収へ',
+    body: 'ルネサスは米子会社を通じ、製品ライフサイクル管理ソフトを提供するArasの持株会社を現金22.5億ドルで取得する契約を公表。規制当局の承認などを条件に2027年上半期の完了を見込み、設計から製造・保守までの製品情報の連携を図る。',
+    source: 'ルネサス 公式発表',
+    sourceUrl: 'https://www.renesas.com/ja/about/newsroom/regarding-acquisition-aras-corporation',
     sourceTier: 'primary',
   },
 ];

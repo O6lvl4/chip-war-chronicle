@@ -106,6 +106,14 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'ai-313', threadId: 'ai', date: '2026-12-14', weight: 2,
+    title: 'AWSとシンガポールEDB、データセンター100MWの追加割当に向け覚書',
+    body: 'AWSとシンガポール経済開発庁は、国内でAWS向けデータセンター容量を100MW追加割当する案について覚書を締結。クラウドやAIサービスの需要に対応する計画で、割当条件は調整中とし、建設着手や稼働開始は発表していない。',
+    source: 'Amazon プレスセンター',
+    sourceUrl: 'https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore',
+    sourceTier: 'primary',
+  },
+  {
     id: 'ai-309', threadId: 'ai', date: '2026-12-15', weight: 2,
     title: 'NVIDIA、判断処理に特化したNemotron 3.5 Decision 8Bの重みを公開',
     body: 'NVIDIAは、AIエージェントのツール選択、提案の確認、上位モデルや人への引き継ぎ判断に向けた80億パラメータのモデルを公開した。BF16版はOpenMDW 1.1で提供され、Hugging Faceの初回公開コミットで4分割の重みを確認できる。',
