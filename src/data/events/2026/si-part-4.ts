@@ -162,6 +162,14 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-219', threadId: 'si', date: '2026-12-10', weight: 2,
+    title: 'GlobalFoundries、日米投資枠の米Fab 8.2で建設管理・運営契約',
+    body: '同社米子会社は、米ニューヨーク州のFab 8.2の建設管理・運営契約を初期20年で締結した。日米の戦略的投資枠で設立されたProjectCoが工場を所有し建設・運営費を負担する。14日の米SEC提出資料によると、2027年1〜3月期までの初回資金3億400万ドルは調達済み。',
+    source: 'GlobalFoundries 米SEC提出資料（Form 6-K）',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-207', threadId: 'si', date: '2026-12-11', weight: 1,
     title: 'Mycronic、アジア顧客から半導体用マスク描画装置を700万〜900万ドルで受注',
     body: 'スウェーデンのMycronicは、アジアの既存顧客から半導体用フォトマスクを作るレーザー描画装置SLXを受注したと発表した。受注額は700万〜900万米ドルで、納入は2027年第4四半期を予定する。顧客名は公表していない。',

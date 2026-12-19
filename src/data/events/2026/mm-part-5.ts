@@ -146,11 +146,27 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'mm-246', threadId: 'mm', date: '2026-12-17', weight: 2,
+    title: '米SOX指数が8.65％上昇し、終値で1万ポイント台を回復',
+    body: 'PHLX半導体指数（SOX）は米国現地17日に前日比8.65％高の1万180.03で引けた。終値で1万台を上回ったのは3日以来。翌18日の終値は1万194.41で、17日比14.38ポイント高。FREDの日次系列とNasdaqの18日表示で水準を照合した。',
+    source: 'FRED（Nasdaqの日次系列）',
+    sourceUrl: 'https://fred.stlouisfed.org/data/NASDAQSOX',
+    sourceTier: 'primary',
+  },
+  {
     id: 'mm-245', threadId: 'mm', date: '2026-12-18', weight: 3,
     title: '日銀、政策金利を1.5％程度に引き上げると決定',
     body: '日本銀行は金融政策決定会合で賛成7・反対2により、無担保コール翌日物を1.5％程度で推移させる方針に変更。補完当座預金制度の適用利率も1.5％、基準貸付利率は1.75％に変更する。いずれも翌営業日の12月21日から適用。',
     source: '日本銀行 金融市場調節方針',
     sourceUrl: 'https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf',
     sourceTier: 'primary',
+  },
+  {
+    id: 'mm-247', threadId: 'mm', date: '2026-12-18', weight: 2,
+    title: 'ファブレス半導体上位10社、7〜9月売上高が前年同期比81％増',
+    body: 'TrendForceの集計で、2026年7〜9月期の世界のファブレスIC設計企業上位10社の合計売上高は1685億7000万ドルだった。前年同期比81％増。首位のNVIDIAは約1090億8000万ドルで、集計対象10社の合計の約65％を占めた。',
+    source: 'TrendForce 独自集計',
+    sourceUrl: 'https://www.trendforce.com/presscenter/news/20261218-13365.html',
+    sourceTier: 'secondary',
   },
 ];

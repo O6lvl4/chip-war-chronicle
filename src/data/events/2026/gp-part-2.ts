@@ -265,4 +265,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.mofa.gov.tw/News_Content.aspx?n=97&s=123633&sms=75',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-146', threadId: 'gp', date: '2026-12-17', weight: 2,
+    title: '中国外務省、日台の経済枠組み協定を巡り日本側に抗議したと発表',
+    body: '中国外務省の郭嘉昆報道官は、前日に東京で署名された日本と台湾の経済枠組み協定について、日本側に抗議したと述べた。中国と外交関係を持つ国が、台湾と主権を含意する公的な協定を交渉・締結することに反対する立場を示した。協定の停止や新たな貿易措置の発表ではない。',
+    source: '中国外交部 定例会見',
+    sourceUrl: 'https://mandalay.china-consulate.gov.cn/eng/fyrth/202612/t20261217_12081821.htm',
+    sourceTier: 'primary',
+  },
 ];
