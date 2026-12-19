@@ -98,6 +98,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-214', threadId: 'pr', date: '2026-12-17', weight: 2,
+    title: 'EUが対ロ制裁第22弾を採択、先端技術などの輸出規制対象に19主体追加',
+    body: 'EU理事会はロシア、トルコ、タイ、UAE、インド、セルビアの計19主体を、軍民両用品や先端技術の輸出規制を厳格に適用するリストに追加した。対ロ輸出を制限する品目には、タンタル・クロム・ニオブなども追加した。理事会規則は17日付で官報に掲載された。',
+    source: 'EU理事会',
+    sourceUrl: 'https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-213', threadId: 'pr', date: '2026-12-18', weight: 2,
     title: '米BIS、先端計算向け品目の迂回などを理由に47主体を輸出管理リストへ追加',
     body: '米BISは日本・台湾など12の仕向地にまたがる47主体をエンティティーリストへ追加し、既存3項目も修正。先端計算向け品目の迂回に関与したとする主体などが対象。最終規則は12月18日発効、官報正式掲載は22日予定とされた。',

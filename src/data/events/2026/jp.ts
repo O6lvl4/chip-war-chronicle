@@ -193,4 +193,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.clb.go.jp/recent-laws/promulgation_law/id=5122',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-76', threadId: 'jp', date: '2026-12-18', weight: 2,
+    title: '新たな国家安全保障戦略を閣議決定、最先端半導体の開発・保全を明記',
+    body: '政府は国家安全保障戦略を改定した。経済安全保障では、同盟国・同志国などとの連携の下で重要鉱物を含む重要物資の供給網を強靱化し、AI・量子・最先端半導体などの開発促進と保全を強化する方針を示した。インド太平洋でのハード・ソフト両面のインフラ整備支援も掲げた。',
+    source: '内閣官房「国家安全保障戦略」',
+    sourceUrl: 'https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku.pdf',
+    sourceTier: 'primary',
+  },
 ];

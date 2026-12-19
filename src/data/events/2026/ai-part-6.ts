@@ -145,4 +145,20 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-314', threadId: 'ai', date: '2026-12-18', weight: 2,
+    title: 'Meta、端末向けMuse Glimmer 1.5の重みをApache 2.0で公開',
+    body: 'Metaは画像・動画・テキスト入力に対応する300億パラメータのモデルを公開。通常精度に加えてINT4とNVFP4の量子化版を配布した。同社の試算では、INT4の重みと100万トークン分の4ビットKVキャッシュは約22.1GiBを使用する。実行用バッファはこの数字に含まない。',
+    source: 'Meta / Hugging Face',
+    sourceUrl: 'https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-315', threadId: 'ai', date: '2026-12-18', weight: 2,
+    title: 'Sharon AI、豪州でB300約8000基を設置し最大4億ドルの融資枠を発表',
+    body: 'Sharon AIは、シドニーのデータセンターにNVIDIA B300約8000基のクラスタを設置したと発表した。併せてBrookfield系の資金提供者と、GPUと顧客契約のキャッシュフローを裏付けとする最大4億ドルの担保付融資枠を契約。融資枠の全額実行や顧客サービス開始は発表していない。',
+    source: 'Sharon AI 公式発表',
+    sourceUrl: 'https://sharonai.com/press-releases/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield/',
+    sourceTier: 'primary',
+  },
 ];
