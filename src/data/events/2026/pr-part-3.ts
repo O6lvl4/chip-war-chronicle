@@ -82,6 +82,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-215', threadId: 'pr', date: '2026-12-14', weight: 2,
+    title: '中国商務部、ドイツの材料企業Sindlhauserを輸出管理リストから除外',
+    body: '中国商務部は、薄膜形成用のスパッタリングターゲットなどを扱うドイツのSindlhauser Materialsを、両用品の輸出管理対象者リストから外すと公告した。同社の申請を審査した結果で、措置は公告日から施行するとしている。',
+    source: '中国商務部 2026年第68号公告',
+    sourceUrl: 'https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/blgg/art/2026/art_7822fd333bad4ebba5c9a5b25a99a6e8.html',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-211', threadId: 'pr', date: '2026-12-15', weight: 2,
     title: '米テキサス州、TSMCのブラゾス郡工場計画に計約2.61億ドルの助成を提示',
     body: 'テキサス州知事は、TSMCのブラゾス郡での半導体工場計画に対し、州企業基金から3148万5000ドル、州半導体基金から2億3000万ドルの助成を提示したと発表。先行して公表された学校区固定資産税の優遇申請とは別の措置で、助成金の支払いや工場稼働を示すものではない。',

@@ -250,6 +250,14 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-220', threadId: 'si', date: '2026-12-17', weight: 2,
+    title: 'SK hynix、次世代HBMをAI推論まで評価する研究基盤を公表',
+    body: 'SK hynixは大学との共同研究で、素子特性から16段積層HBM、LLM推論の性能・電力まで評価する基盤を公表した。シリコン3D DRAMと酸化物半導体を使う3D DRAM・3D FeRAMをシミュレーションで比較した。論文発表は米国時間15日。',
+    source: 'SK hynix Newsroom',
+    sourceUrl: 'https://news.skhynix.com/en/hbm-stco-in-iedm-2026/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-218', threadId: 'si', date: '2026-12-18', weight: 2,
     title: 'ルネサス、米PLMソフト企業Arasを22.5億ドルで買収へ',
     body: 'ルネサスは米子会社を通じ、製品ライフサイクル管理ソフトを提供するArasの持株会社を現金22.5億ドルで取得する契約を公表。規制当局の承認などを条件に2027年上半期の完了を見込み、設計から製造・保守までの製品情報の連携を図る。',
