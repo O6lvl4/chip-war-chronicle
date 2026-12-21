@@ -281,4 +281,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123650',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-148', threadId: 'gp', date: '2026-12-19', weight: 2,
+    title: '世界人工知能協力機構が初の理事会を上海で開催し、正式に活動開始',
+    body: '中国が設立を提唱した世界人工知能協力機構は上海で初の理事会全体会合を開き、正式に活動を始めた。創設加盟国から約300人の代表が参加し、議事規則、事務局の運営規則、財務規則などを承認した。会合ではAIの開発・ガバナンスと2027年の協力課題を議論した。',
+    source: '中国外交部 初回理事会発表',
+    sourceUrl: 'https://www.mfa.gov.cn/wjb_673085/zygy_673101/MZX/xgxw_673105/202612/t20261219_12082991.shtml',
+    sourceTier: 'primary',
+  },
 ];

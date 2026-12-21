@@ -121,4 +121,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://public-inspection.federalregister.gov/2026-26009.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-216', threadId: 'pr', date: '2026-12-21', weight: 2,
+    title: '米下院、先端集積回路の輸出管理強化法案を331対0で可決',
+    body: '米下院は輸出管理近代化法案（S.6088）を賛成331、反対0で可決した。対象となる集積回路を懸念国へ輸出・再輸出したり国内移転したりする際の許可要件を定め、半導体製造装置の輸出管理を巡る同盟国との協調も盛り込む。下院での可決は成立・施行とは異なる。',
+    source: '米下院書記官 下院議事記録',
+    sourceUrl: 'https://clerk.house.gov/evs/2026/roll382.xml',
+    sourceTier: 'primary',
+  },
 ];

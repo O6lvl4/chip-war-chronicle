@@ -209,4 +209,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320041',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-78', threadId: 'jp', date: '2026-12-21', weight: 2,
+    title: '政府がパワーGX戦略を取りまとめ、2035年度に約30GWの電力基盤確保を目指す',
+    body: '政府はGX実行会議の議論を踏まえ、パワーGX戦略を取りまとめた。AIデータセンター向けの電力需要を2031年度に10GW超、2035年度に20GW超と見込み、必要な電力インフラをそれぞれ約15GW、約30GW確保する方針を示した。既存の送電網の活用や立地誘導、新規の電源・系統整備を進める。',
+    source: '内閣官房 パワーGX戦略',
+    sourceUrl: 'https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/powergx_senryaku_honbun.pdf',
+    sourceTier: 'primary',
+  },
 ];
