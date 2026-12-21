@@ -177,4 +177,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf?period=2026-11',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-249', threadId: 'mm', date: '2026-12-21', weight: 2,
+    title: '韓国、12月1〜20日の半導体輸出が393億ドルで同期間最高',
+    body: '韓国関税庁の速報によると、12月1〜20日の半導体輸出額は393億ドルで、月初から20日までの集計として過去最高となった。同期間の総輸出は前年同期比83.5％増の788億5800万ドル、輸入は27.8％増の500億9800万ドル、貿易黒字は287億6000万ドルだった。',
+    source: '韓国関税庁 12月1〜20日輸出入速報',
+    sourceUrl: 'https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10187206&nttSnUrl=2f68250c7607dd15f4737470ff0e8eca',
+    sourceTier: 'primary',
+  },
 ];

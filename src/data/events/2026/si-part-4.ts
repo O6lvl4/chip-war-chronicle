@@ -265,4 +265,20 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://www.renesas.com/ja/about/newsroom/regarding-acquisition-aras-corporation',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-221', threadId: 'si', date: '2026-12-21', weight: 2,
+    title: 'Infineonとレゾナック、200mm SiCエピ材料の複数年供給契約を締結',
+    body: '独Infineonとレゾナックは、直径200mmの炭化ケイ素（SiC）エピタキシャル材料を対象とする複数年の供給契約を締結した。Infineonは150mmから200mmへの製造移行を支え、電気自動車や再生可能エネルギー、AIデータセンター向け電源で使うSiCの供給元を多様化する。',
+    source: 'Infineon プレスリリース',
+    sourceUrl: 'https://www.infineon.com/press-release/2026/infpr202612-043',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-222', threadId: 'si', date: '2026-12-21', weight: 2,
+    title: 'STMicroelectronics、ポルトガルの光半導体設計企業PICadvancedの買収を完了',
+    body: 'STMicroelectronicsは、ポルトガルのPICadvancedの買収を完了したと発表した。フォトニック・電子集積回路の設計、電気・光学特性の検証、試作、パッケージ開発の能力を取り込み、光通信向けシリコンフォトニクスの設計開発体制を拡充する。買収金額は発表資料では明らかにしていない。',
+    source: 'STMicroelectronics Newsroom',
+    sourceUrl: 'https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced-2026-c3432.html',
+    sourceTier: 'primary',
+  },
 ];
