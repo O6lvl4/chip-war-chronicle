@@ -201,4 +201,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.cas.go.jp/jp/siryou/anzenhoshou/261218/kokka_anzenhoshou_senryaku.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-77', threadId: 'jp', date: '2026-12-18', weight: 2,
+    title: '外為令と輸出貿易管理令の改正政令を公布',
+    body: '外為令と輸出貿易管理令の改正政令が公布された。輸出管理リストの測定機器の区分を改め、サンプリングオシロスコープの記載をリアルタイムオシロスコープに変更する。原則の施行日は公布から2か月後で、一部は公布日または翌日に施行する。',
+    source: '経済産業省 e-Gov公示',
+    sourceUrl: 'https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320041',
+    sourceTier: 'primary',
+  },
 ];

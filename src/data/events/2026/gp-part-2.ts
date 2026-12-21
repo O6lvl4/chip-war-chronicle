@@ -273,4 +273,12 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceUrl: 'https://mandalay.china-consulate.gov.cn/eng/fyrth/202612/t20261217_12081821.htm',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-147', threadId: 'gp', date: '2026-12-19', weight: 2,
+    title: '台湾外交部、米大統領の半導体生産地を巡る発言に反論',
+    body: '台湾外交部は、米大統領が18日に半導体規制への質問に答えた際の発言を受け、台湾と中国は互いに隷属せず、台湾製は台湾製だと説明した。米国などとの意思疎通を続け、ハイテク供給網への台湾の貢献について理解を求めるとした。',
+    source: '台湾外交部',
+    sourceUrl: 'https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123650',
+    sourceTier: 'primary',
+  },
 ];

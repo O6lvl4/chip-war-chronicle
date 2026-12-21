@@ -169,4 +169,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.trendforce.com/presscenter/news/20261218-13365.html',
     sourceTier: 'secondary',
   },
+  {
+    id: 'mm-248', threadId: 'mm', date: '2026-12-18', weight: 2,
+    title: '日本の11月消費者物価、前年比2.5%上昇 生鮮食品除く指数は2.6%増',
+    body: '総務省が発表した11月の全国消費者物価指数（2025年基準）は、総合が前年同月比2.5%上昇した。生鮮食品を除く指数は2.6%上昇し、前月の2.2%から伸びが拡大した。生鮮食品とエネルギーを除く指数は2.2%上昇だった。',
+    source: '総務省統計局',
+    sourceUrl: 'https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf?period=2026-11',
+    sourceTier: 'primary',
+  },
 ];

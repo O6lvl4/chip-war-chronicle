@@ -161,4 +161,20 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://sharonai.com/press-releases/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield/',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-316', threadId: 'ai', date: '2026-12-18', weight: 2,
+    title: 'Digi Power X、Vera Rubinを使う1.716億ドルのAI推論契約',
+    body: 'Digi Power Xは、相手先非公表の計算事業者と5年総額1億7160万ドルの推論契約を結んだと発表した。既存拠点にIT負荷1.6MWの設備を設け、NVIDIA Vera Rubin NVL72を使う。サービス開始目標は2027年6月。',
+    source: 'Digi Power X',
+    sourceUrl: 'https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-317', threadId: 'ai', date: '2026-12-18', weight: 2,
+    title: 'NVIDIA、コード作業向けNemotron-Labs Cascade-3の重みを公開',
+    body: 'NVIDIAは総300億、推論時に有効なパラメータが30億の混合エキスパートモデルをOpenMDW 1.1で公開した。既存のNemotron 3 Nanoをベースに学習し、ソフトウェア開発やターミナル操作などのエージェント作業を対象とする。',
+    source: 'NVIDIA公式 Hugging Face',
+    sourceUrl: 'https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B',
+    sourceTier: 'primary',
+  },
 ];
