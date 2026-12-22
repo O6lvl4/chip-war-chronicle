@@ -209,4 +209,12 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-322', threadId: 'ai', date: '2026-12-22', weight: 2,
+    title: '川崎重工と鴻海グループ、台湾でAIロボット合弁設立へ基本合意',
+    body: '川崎重工と鴻海科技グループ、その傘下の広宇科技は台湾でAIロボティクスの合弁会社を設立する基本合意書を締結した。出資は鴻海側のファンドと広宇科技が計51％、川崎重工が49％とする構想で、会社設立や製品投入を発表したものではない。',
+    source: '川崎重工・広宇科技 共同発表',
+    sourceUrl: 'https://www.khi.co.jp/pressrelease/news_261222-2.pdf',
+    sourceTier: 'primary',
+  },
 ];

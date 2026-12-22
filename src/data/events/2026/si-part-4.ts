@@ -281,4 +281,12 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceUrl: 'https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced-2026-c3432.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-223', threadId: 'si', date: '2026-12-22', weight: 2,
+    title: 'Samsung、AIサーバー向けLPDDR5Xメモリモジュールの仕様を公表',
+    body: 'SamsungはCES 2027のイノベーション賞を受けたAIサーバー向けLPDDR5X SOCAMM2の仕様を公表した。同社によると、帯域は1モジュール当たり最大153.6GB/sで、一般的なDDR5 RDIMMよりモジュールの外形を約7割小さく設計した。',
+    source: 'Samsung Semiconductor 技術ブログ',
+    sourceUrl: 'https://semiconductor.samsung.com/news-events/tech-blog/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/',
+    sourceTier: 'primary',
+  },
 ];

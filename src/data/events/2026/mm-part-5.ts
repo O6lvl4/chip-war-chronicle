@@ -185,4 +185,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10187206&nttSnUrl=2f68250c7607dd15f4737470ff0e8eca',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-250', threadId: 'mm', date: '2026-12-22', weight: 2,
+    title: '台湾の11月電子製品受注が前年同月比104.9％増、578.4億ドル',
+    body: '台湾経済部によると、11月の外需受注は前年同月比79.4％増の1,309.8億ドル。うち電子製品は578.4億ドルで同104.9％増えた。同部はAI・高性能計算向けの需要を背景に、ICの設計・製造やメモリなどの受注が増えたと説明した。',
+    source: '台湾経済部 11月外需受注統計',
+    sourceUrl: 'https://www.moea.gov.tw/Mns/DOS/Publish/wHandPublish_File.ashx?pub_id=3407',
+    sourceTier: 'primary',
+  },
 ];
