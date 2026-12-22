@@ -129,4 +129,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://clerk.house.gov/evs/2026/roll382.xml',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-217', threadId: 'pr', date: '2026-12-22', weight: 2,
+    title: '韓国産業通商部、米半導体輸出管理の影響を企業と点検',
+    body: '韓国産業通商部はソウルで半導体企業と業界団体を集め、第3回の官民産業安保対話を開催した。米国の輸出管理立法や国際的な議論の動向を説明し、先端メモリや製造装置・部品への影響と対応策を個別に協議した。新たな規制や適用除外を発表したわけではない。',
+    source: '韓国産業通商部 報道資料',
+    sourceUrl: 'https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/427543ad4e94befb2b6e4b6f24d2adb9',
+    sourceTier: 'primary',
+  },
 ];
