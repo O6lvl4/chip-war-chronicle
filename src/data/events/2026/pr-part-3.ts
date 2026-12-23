@@ -137,4 +137,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/427543ad4e94befb2b6e4b6f24d2adb9',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-218', threadId: 'pr', date: '2026-12-23', weight: 2,
+    title: '中国商務部、ガリウムの無許可輸出で日系2社への行政処分を公表',
+    body: '中国商務部は6月と7月に調査を開始した信越（長汀）科技と贛州三徳稀土産業について、管理対象の金属ガリウムを無許可で大量輸出したと認定。違法行為の停止、違法所得没収と約4.45億元、7355.18万元の罰金をそれぞれ決定した。',
+    source: '中国商務部報道官発表（12月23日）',
+    sourceUrl: 'https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html',
+    sourceTier: 'primary',
+  },
 ];

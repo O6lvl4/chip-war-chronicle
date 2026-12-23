@@ -193,4 +193,28 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.moea.gov.tw/Mns/DOS/Publish/wHandPublish_File.ashx?pub_id=3407',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-251', threadId: 'mm', date: '2026-12-22', weight: 2,
+    title: '米SOX指数4.57％安、終値で1万ポイントを下回る',
+    body: '米フィラデルフィア半導体株指数は12月22日に9662.64で引け、前取引日終値10125.62から462.98ポイント（4.57％）下落した。Nasdaq提供のFRED日次系列で確認した12月22日の確定観測値。',
+    source: 'FRED・Nasdaq Daily Index Data（12月22日）',
+    sourceUrl: 'https://fred.stlouisfed.org/series/NASDAQSOX',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-252', threadId: 'mm', date: '2026-12-23', weight: 2,
+    title: '米11月PCE物価指数3.8％上昇、コアは3.4％増',
+    body: '米商務省BEAが11月の個人所得・消費支出を公表。PCE物価指数は前年比3.8％、食品・エネルギー除く指数は同3.4％上昇。前月比はそれぞれ0.1％、0.2％で、実質個人消費支出は前月比0.3％増だった。',
+    source: '米商務省BEA Personal Income and Outlays（12月23日）',
+    sourceUrl: 'https://bea.gov/news/2026/personal-income-and-outlays-november-2026',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-253', threadId: 'mm', date: '2026-12-23', weight: 2,
+    title: '米7〜9月実質GDP確報は年率4.3％増、情報産業・耐久財製造業が寄与',
+    body: '米商務省BEAは2026年第3四半期の実質GDPの3次推計を年率4.3％増と発表。2次推計と同率で、4〜6月期は2.2％増だった。今回公表された産業別付加価値では情報産業と耐久財製造業が増加の主な寄与業種となった。',
+    source: '米商務省BEA GDP Third Estimate and Industries（12月23日）',
+    sourceUrl: 'https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd',
+    sourceTier: 'primary',
+  },
 ];

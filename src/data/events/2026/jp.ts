@@ -217,4 +217,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/powergx_senryaku_honbun.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-79', threadId: 'jp', date: '2026-12-22', weight: 2,
+    title: '政府、インフラシステム海外展開戦略2030を改定、AIと供給網を横断課題に',
+    body: '経協インフラ戦略会議が12月22日に改定版を決定。2030年のインフラシステム受注額目標を45兆円から50兆円へ引き上げ、供給網強靱化・防災・AIを横断的視点に位置付けた。デジタル分野の海外展開とAI計算基盤整備支援などを掲げる。',
+    source: '内閣官房 インフラシステム海外展開戦略2030令和8年改定版',
+    sourceUrl: 'https://www.cas.go.jp/jp/seisakukaigi/keikyou/dai59/infra_senryaku_r8.pdf',
+    sourceTier: 'primary',
+  },
 ];
