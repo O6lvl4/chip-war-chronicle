@@ -25,4 +25,28 @@ export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20261223501469/140120261223501469.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-227', threadId: 'si', date: '2026-12-24', weight: 2,
+    title: '日東電工、シャープ津工場の資産取得を完了し約420億円の投資を決定',
+    body: '日東電工は三重県津市のシャープ工場の土地・建物などを222億円で取得し、取得費を含め総額約420億円を投じることを決定した。半導体チップ実装用の次世代薄型基板向けで、2027年度下期から設備導入、2029年度の量産開始を目指す。',
+    source: '日東電工 発表',
+    sourceUrl: 'https://www.nitto.com/jp/ja/press/2026/1224.jsp',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-228', threadId: 'si', date: '2026-12-24', weight: 2,
+    title: 'ルネサスとAtom、ヒューマノイド向け半導体の開発協業で覚書',
+    body: 'ルネサスはAtomとヒューマノイド向け半導体ソリューションの開発協業に関する覚書を締結した。モーター制御、センサー、通信、電源など幅広い半導体分野で協力し、実機への統合やルネサス製造拠点での現場検証を進める。',
+    source: 'ルネサス 発表',
+    sourceUrl: 'https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-229', threadId: 'si', date: '2026-12-24', weight: 3,
+    title: 'SK hynix、AI・半導体ファンドへ100億ドルの現金出資を決議',
+    body: 'SK hynixは23日の取締役会でAI・半導体ファンドへの100億ドル（約13.4兆ウォン）の現金出資を決議し、24日に開示した。2027年1〜12月に外部ファンドを通じて間接投資し、設立後は四半期ごとに分割で出資する計画。金額と期間は変動しうる。',
+    source: 'SK hynix DART適時開示',
+    sourceUrl: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001',
+    sourceTier: 'primary',
+  },
 ];
