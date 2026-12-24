@@ -217,4 +217,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-254', threadId: 'mm', date: '2026-12-23', weight: 1,
+    title: '米11月耐久財受注1.6%減、電子製品は小幅増',
+    body: '米国勢調査局の11月速報では耐久財新規受注3406億ドル、前月比1.6%減。コンピューター・電子製品の受注は312.82億ドルで0.1%増、出荷は351.03億ドルで0.1%増。受注統計には半導体産業のデータを含まない。',
+    source: '米国勢調査局・耐久財受注速報 Table 1',
+    sourceUrl: 'https://www.census.gov/manufacturing/m3/adv/pdf/table1a.pdf',
+    sourceTier: 'primary',
+  },
 ];

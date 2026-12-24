@@ -225,4 +225,20 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.cas.go.jp/jp/seisakukaigi/keikyou/dai59/infra_senryaku_r8.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-80', threadId: 'jp', date: '2026-12-24', weight: 2,
+    title: '政府、危機管理・成長投資の特別会計新設案を提示 5年20兆円規模',
+    body: '経済財政諮問会議・日本成長戦略会議の合同会議が、危機管理投資・成長投資特別会計の新設案を提示。対象にAI・半導体などを含め、5年間に約20兆円、2027年度予算案に2.9兆円を見込む。産業競争力強化法等の改正案を次期通常国会に提出する方針で、成立はまだしていない。',
+    source: '内閣府 合同会議資料3（実行計画案の概要）',
+    sourceUrl: 'https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_03.pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'jp-81', threadId: 'jp', date: '2026-12-24', weight: 2,
+    title: '政府、2027年通常国会で高性能AIサービスの義務規定を含むAI法改正を目指す',
+    body: '日本成長戦略会議の合同会議資料は、高性能なAIサービスを提供する事業者に重大な悪影響の防止義務などを設けるAI法改正を、次期通常国会への法案提出を目指す事項として示した。対象事業者の詳細や具体的な義務はまだ規定されていない。',
+    source: '内閣府 合同会議資料（資料6）',
+    sourceUrl: 'https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_06.pdf',
+    sourceTier: 'primary',
+  },
 ];
