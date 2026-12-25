@@ -241,4 +241,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_06.pdf',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-82', threadId: 'jp', date: '2026-12-25', weight: 2,
+    title: '政府、2027年度予算案を閣議決定 AI・半導体・ロボットに1兆9815億円',
+    body: '財務省の予算資料によると、AI・半導体・ロボット関連は1兆9815億円（国庫債務負担行為を含め3兆3869億円）。うちAI・半導体産業基盤強化フレームは8875億円。危機管理投資・成長投資特別会計（仮称）には予算案全体で2.9兆円を計上。予算・関係法案は未成立。',
+    source: '財務省 令和9年度予算政府案（予算のポイント・経産省関係予算概要）',
+    sourceUrl: 'https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html',
+    sourceTier: 'primary',
+  },
 ];

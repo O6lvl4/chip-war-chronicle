@@ -202,6 +202,14 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'ai-332', threadId: 'ai', date: '2026-12-18', weight: 2,
+    title: 'Noetra、国産大規模言語モデル2種の利用申請を開始',
+    body: 'NoetraとNEDOがFRONTiaの初年度成果として1100億パラメータの通常モデルと2260億パラメータのMoE型モデルを発表した。日本国内の法人・団体を対象に、国内の研究開発・社内業務など非商用目的に限り、規約同意と申請を経て学習済み重みを提供する。',
+    source: 'Noetra・NEDO公式共同発表',
+    sourceUrl: 'https://www.noetra.co.jp/news/press/20261218_01/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'ai-319', threadId: 'ai', date: '2026-12-21', weight: 1,
     title: 'Exascale、米データセンター向けNVIDIA B300計96基の納入を公表',
     body: 'ExascaleとSUNONは、約820万ドルの契約に基づくNVIDIA HGX B300システム12台、GPU計96基が米国のデータセンターに納入され、機材代金も支払い済みと発表した。現地での設置と試験を経て計算サービスを提供する計画で、発表時点では稼働開始を確認していない。',

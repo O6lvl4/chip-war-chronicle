@@ -145,4 +145,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-219', threadId: 'pr', date: '2026-12-23', weight: 1,
+    title: '中国工業情報化部、レアアース管理条例の行政処罰基準を公布',
+    body: '中国工業情報化部はレアアース管理条例に基づく行政処罰の裁量基準表を公布し、同日施行した。年間採掘・製錬分離枠の超過や無枠操業、違法製品の取引、輸出企業を含む流通情報の記録・追跡義務違反について罰金等の適用条件を具体化。新たな輸出禁止措置ではない。',
+    source: '中国工業情報化部 工信部原〔2026〕262号（12月23日公布）',
+    sourceUrl: 'https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html',
+    sourceTier: 'primary',
+  },
 ];
