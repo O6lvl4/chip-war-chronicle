@@ -249,4 +249,28 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-83', threadId: 'jp', date: '2026-12-25', weight: 2,
+    title: '政府、日本成長戦略実行計画を閣議決定 半導体の5年間の官民投資を39.4兆円と想定',
+    body: '政府は17戦略分野の投資計画を閣議決定。半導体の5年間の官民投資額を39.4兆円、バーティカルAIを7.7兆円と想定した。半導体では2027年度後半の2nm量産開始、2028年度の先端パッケージ量産開始、2030年の国内生産売上高15兆円を目標に掲げる。',
+    source: '内閣官房 日本成長戦略実行計画（閣議決定）',
+    sourceUrl: 'https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf#page=1',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'jp-84', threadId: 'jp', date: '2026-12-25', weight: 2,
+    title: '政府、半導体の国内生産促進税制の期限終了時廃止を方針化',
+    body: '政府は2027年度税制改正大綱を閣議決定した。戦略分野国内生産促進税制のうち半導体向け措置を、所要の経過措置を設けた上で適用期限の到来時に廃止する方針を示した。現行制度は2026年度末までの事業計画認定を対象とする。税制改正法は未成立。',
+    source: '財務省 令和9年度税制改正の大綱（65頁）',
+    sourceUrl: 'https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf#page=65',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'jp-85', threadId: 'jp', date: '2026-12-25', weight: 2,
+    title: '人工知能戦略本部、2030年のAX具体像と19重点領域の戦略を決定',
+    body: '人工知能戦略本部はAXの具体像と領域別戦略を決定した。19重点領域を設定し、国内AIサーバー設計・製造能力の確保、行政・中小企業・大学等での計算資源の共同利用・調達を推進する。安全なAIエージェント実行管理を含む連携基盤の整備も掲げる。',
+    source: '内閣府 人工知能戦略本部決定 AXの具体像',
+    sourceUrl: 'https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/ax.pdf#page=1',
+    sourceTier: 'primary',
+  },
 ];

@@ -130,6 +130,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-220', threadId: 'pr', date: '2026-12-21', weight: 2,
+    title: 'シンガポール財務省、Megaspeedなど4社の調査官任命を発表',
+    body: 'シンガポール財務省は、20日に会社法第231条に基づく調査官をMegaspeedなど4社に任命したと発表。先端半導体の不正移転を巡る疑惑を受け、サーバー購入時の虚偽申告などを巡る既存の刑事調査を補完し、事業活動・財務取引・経営実態を調べる。違反を認定したものではない。',
+    source: 'シンガポール財務省 12月21日付発表',
+    sourceUrl: 'https://www.mof.gov.sg/news-resources/newsroom/appointment-of-inspector-to-investigate-megaspeed-international-pte--ltd--and-3-other-companies/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-217', threadId: 'pr', date: '2026-12-22', weight: 2,
     title: '韓国産業通商部、米半導体輸出管理の影響を企業と点検',
     body: '韓国産業通商部はソウルで半導体企業と業界団体を集め、第3回の官民産業安保対話を開催した。米国の輸出管理立法や国際的な議論の動向を説明し、先端メモリや製造装置・部品への影響と対応策を個別に協議した。新たな規制や適用除外を発表したわけではない。',
@@ -151,6 +159,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     body: '中国工業情報化部はレアアース管理条例に基づく行政処罰の裁量基準表を公布し、同日施行した。年間採掘・製錬分離枠の超過や無枠操業、違法製品の取引、輸出企業を含む流通情報の記録・追跡義務違反について罰金等の適用条件を具体化。新たな輸出禁止措置ではない。',
     source: '中国工業情報化部 工信部原〔2026〕262号（12月23日公布）',
     sourceUrl: 'https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'pr-221', threadId: 'pr', date: '2026-12-25', weight: 2,
+    title: 'NEDO、フィジカルAI向け自己改善型AIの研究実施予定先にSakana AIを選定',
+    body: 'NEDOはポスト5G事業の公募5件からSakana AIを実施予定先に選定した。2026〜2028年度にエージェント向け言語モデルと実世界データを学ぶ世界モデルを事前学習から開発し、AIによる改良の反復で開発費を抑えられるか検証する。成果の確立や提供開始ではない。',
+    source: 'NEDO 実施体制の決定',
+    sourceUrl: 'https://www.nedo.go.jp/koubo/CD3_100447.html',
     sourceTier: 'primary',
   },
 ];
