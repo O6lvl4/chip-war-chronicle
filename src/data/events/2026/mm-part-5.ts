@@ -202,6 +202,14 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'mm-257', threadId: 'mm', date: '2026-12-22', weight: 2,
+    title: '韓国の11月半導体生産者物価が前年同月比86.6％上昇',
+    body: '韓国銀行の11月生産者物価指数速報で、半導体は指数248.21、前年同月比86.6％上昇、前月比2.5％上昇。DRAMは前年同月比274.1％、前月比2.7％上昇した。一方、生産者物価指数全体は前年同月比6.6％上昇、前月比0.4％低下だった。',
+    source: '韓国銀行 11月生産者物価指数（速報）',
+    sourceUrl: 'https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=201263&nttId=11068050',
+    sourceTier: 'primary',
+  },
+  {
     id: 'mm-252', threadId: 'mm', date: '2026-12-23', weight: 2,
     title: '米11月PCE物価指数3.8％上昇、コアは3.4％増',
     body: '米商務省BEAが11月の個人所得・消費支出を公表。PCE物価指数は前年比3.8％、食品・エネルギー除く指数は同3.4％上昇。前月比はそれぞれ0.1％、0.2％で、実質個人消費支出は前月比0.3％増だった。',
@@ -223,6 +231,22 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     body: '米国勢調査局の11月速報では耐久財新規受注3406億ドル、前月比1.6%減。コンピューター・電子製品の受注は312.82億ドルで0.1%増、出荷は351.03億ドルで0.1%増。受注統計には半導体産業のデータを含まない。',
     source: '米国勢調査局・耐久財受注速報 Table 1',
     sourceUrl: 'https://www.census.gov/manufacturing/m3/adv/pdf/table1a.pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-256', threadId: 'mm', date: '2026-12-23', weight: 2,
+    title: '台湾の11月集積回路生産指数が前年同月比42.04％増',
+    body: '台湾経済部の11月工業生産統計によると、集積回路産業の生産指数は211.42（2021年＝100）で前年同月比42.04％増、前月比6.81％増。電子部品産業は前年同月比39.55％増、工業生産全体は29.38％増だった。経済部はAI・高性能計算向けの需要を背景に挙げた。',
+    source: '台湾経済部 11月工業生産統計（2ページ）',
+    sourceUrl: 'https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=129716#page=2',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-255', threadId: 'mm', date: '2026-12-24', weight: 2,
+    title: '台湾の1〜11月半導体製造装置輸出額が46.7％増、72億ドルに',
+    body: '台湾財政部が統計速報を公表。1〜11月の半導体製造装置輸出額は前年同期比46.7％増の72億ドルで、機械輸出全体の25.5％を占めた。仕向け先は中国・香港が27.1％、ASEANが27.0％。ASEAN向けは前年同期比109.7％増だった。',
+    source: '台湾財政部 統計速報第22号',
+    sourceUrl: 'https://service.mof.gov.tw/public/Data/statistic/bulletin/115/2026_22_M%26EMP_EX.pdf',
     sourceTier: 'primary',
   },
 ];

@@ -17,4 +17,12 @@ export const EVENTS_2026_GP_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-151', threadId: 'gp', date: '2026-12-25', weight: 2,
+    title: 'UKMTO、紅海・アデン湾で商船への攻撃報告が再び発生と公表',
+    body: '英国海上貿易機関は25日付週報で、紅海・アデン湾周辺では114日間にわたり商船への攻撃報告がなかった後、直近2週間にタンカー2隻への攻撃が報告されたと公表。バブ・エル・マンデブ海峡の通航数は7月22日の封鎖表明前より約21％少ない水準だった。',
+    source: 'UKMTO 12月25日付 Weekly VRA Overview（4ページ）',
+    sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/20261225-ukmto_vra_overview_u.pdf?rev=c8f3f45a7c0c4e1b96f2dd102aacb353#page=4',
+    sourceTier: 'primary',
+  },
 ];
