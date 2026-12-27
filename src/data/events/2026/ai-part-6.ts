@@ -146,6 +146,14 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'ai-342', threadId: 'ai', date: '2026-12-16', weight: 1,
+    title: '福島県双葉町で受電規模2MWの分散型AIデータセンターが竣工',
+    body: 'デジタルダイナミックと日本アジア投資グループの合弁会社が福島県双葉町で受電規模2MWの施設を竣工した。全国300拠点を目指す地方分散型構想の一環で、B300搭載GPUサーバーの設置・稼働は12月末から順次予定。AI計算力の提供時期は未公表。',
+    source: 'デジタルダイナミック公式発表',
+    sourceUrl: 'https://digital-dynamic.co.jp/news/press-release/1033',
+    sourceTier: 'primary',
+  },
+  {
     id: 'ai-312', threadId: 'ai', date: '2026-12-17', weight: 2,
     title: 'Mistral、NVIDIAと事前学習したMistral 5 Nano・Flashの重みを公開',
     body: 'MistralはNanoとFlashのプレビューを独自の重み公開ライセンスで公開した。Nanoは総952億・稼働67億パラメータで、モデルカードではH100またはH200を1基とする構成を示す。Flashは総4221億・稼働241億パラメータ。両モデルの文脈長は100万トークン。',
@@ -279,14 +287,6 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     body: 'Zyphraが総610億・活性39億パラメータのMoE音声モデルをApache 2.0で公開した。音声合成、音声認識、音声理解を単一モデルに統合。公式リポジトリにBF16・量子化済み重みがあり、提供元によれば8ビット量子化で80GB GPU 1基に収まる。',
     source: 'Zyphra公式モデルカード',
     sourceUrl: 'https://huggingface.co/Zyphra/ZONOS3-Small',
-    sourceTier: 'primary',
-  },
-  {
-    id: 'ai-336', threadId: 'ai', date: '2026-12-22', weight: 2,
-    title: 'WhiteFiber、米NC-1データセンターの融資2億ドルを受領',
-    body: 'AIインフラ事業者WhiteFiberは、ノースカロライナ州マディソンのNC-1データセンターに関する既存の融資契約に基づき、子会社が2億ドルの当初融資を受領したと公表。総枠3億ドルのうち残る1億ドルは条件付きで未実行。',
-    source: 'WhiteFiber SEC Form 8-K',
-    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm',
     sourceTier: 'primary',
   },
 ];
