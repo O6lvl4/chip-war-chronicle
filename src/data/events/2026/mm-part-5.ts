@@ -242,11 +242,27 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'mm-258', threadId: 'mm', date: '2026-12-23', weight: 2,
+    title: 'DDR5のスポット価格が12月初から16%下落、TrendForce報告',
+    body: 'TrendForceによると、DDR5 2Gx8のスポット価格は12月初から22日までに16%下落。DDR4 1Gx8 3200MT/sも16日から22日までに3.12%安の38.56ドルとなり、512Gb TLC NANDウエハーは21日時点で週間1.48%安の9.236ドル。契約価格とは異なる。',
+    source: 'TrendForce News（同社のスポット価格調査）',
+    sourceUrl: 'https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/',
+    sourceTier: 'secondary',
+  },
+  {
     id: 'mm-255', threadId: 'mm', date: '2026-12-24', weight: 2,
     title: '台湾の1〜11月半導体製造装置輸出額が46.7％増、72億ドルに',
     body: '台湾財政部が統計速報を公表。1〜11月の半導体製造装置輸出額は前年同期比46.7％増の72億ドルで、機械輸出全体の25.5％を占めた。仕向け先は中国・香港が27.1％、ASEANが27.0％。ASEAN向けは前年同期比109.7％増だった。',
     source: '台湾財政部 統計速報第22号',
     sourceUrl: 'https://service.mof.gov.tw/public/Data/statistic/bulletin/115/2026_22_M%26EMP_EX.pdf',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-259', threadId: 'mm', date: '2026-12-27', weight: 2,
+    title: '中国の電子機器製造業、1〜11月利益が前年同期比103.1%増',
+    body: '中国国家統計局が公表した規模以上工業企業（年主営業収入2000万元以上）の統計。1〜11月のコンピューター・通信・その他電子機器製造業の利益は前年同期比103.1%増の1兆2762.1億元、営業収入は21.8%増。工業企業全体の利益は14.8%増だった。',
+    source: '中国国家統計局 1〜11月工業企業利益（表3）',
+    sourceUrl: 'https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html',
     sourceTier: 'primary',
   },
 ];

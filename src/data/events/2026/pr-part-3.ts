@@ -169,4 +169,12 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.nedo.go.jp/koubo/CD3_100447.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-222', threadId: 'pr', date: '2026-12-27', weight: 2,
+    title: '中国商務部、対米貿易障壁調査2件の完了を公表',
+    body: '中国商務部は3月27日に着手した米国の世界供給網・グリーン製品貿易に関する2件の貿易障壁調査が完了し、最終結論に達したと発表。前者はハイテク製品の対中輸出規制なども調査対象。結論は適時公表するとし、具体的な認定内容や対抗措置は明らかにしていない。',
+    source: '中国商務部 12月27日報道官談話',
+    sourceUrl: 'https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html',
+    sourceTier: 'primary',
+  },
 ];

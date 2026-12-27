@@ -2,6 +2,14 @@ import type { TimelineEvent } from '../../../types';
 
 export const EVENTS_2026_AI_PART_7: TimelineEvent[] = [
   {
+    id: 'ai-336', threadId: 'ai', date: '2026-12-22', weight: 2,
+    title: 'WhiteFiber、米NC-1データセンターの融資2億ドルを受領',
+    body: 'AIインフラ事業者WhiteFiberは、ノースカロライナ州マディソンのNC-1データセンターに関する既存の融資契約に基づき、子会社が2億ドルの当初融資を受領したと公表。総枠3億ドルのうち残る1億ドルは条件付きで未実行。',
+    source: 'WhiteFiber SEC Form 8-K',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm',
+    sourceTier: 'primary',
+  },
+  {
     id: 'ai-323', threadId: 'ai', date: '2026-12-23', weight: 2,
     title: 'Z.ai、Loop Transformer採用のGLM-5.4の重みを公開',
     body: 'Z.ai初のLoop Transformer採用の旗艦モデルをHugging Faceで公開。総7540億パラメータのモデルにMXFP8形式を用い、公開ファイル一覧には約780GBのデータと282分割のsafetensorsが並ぶ。初回コミットは12月23日で、同日ライセンスを更新した。',
@@ -23,6 +31,30 @@ export const EVENTS_2026_AI_PART_7: TimelineEvent[] = [
     body: 'Qwen系を基にした画像・テキスト対応のMoEモデル2種の重みを公開。125B中6B、35B中3Bをトークンごとに使用する。ツール・端末操作などを対象に、125B版の自社評価はOSWorld 2.1で70.4％。125B版はQwen系のライセンスで配布する。',
     source: 'inclusionAI Hugging Face モデルカード',
     sourceUrl: 'https://huggingface.co/inclusionAI/Agent-Venus-125BA6B',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-339', threadId: 'ai', date: '2026-12-23', weight: 2,
+    title: 'Freedom Holding、カザフスタンでB300搭載サーバー432台の調達計画を公表',
+    body: 'Freedom HoldingはカザフスタンのAI基盤整備で約4億ドルのNVIDIA製機器の調達計画を公表。第1段階はB300搭載サーバー432台、必要電力6.5MWで、納入は米国の輸出承認が条件。2027年にGPUクラウドの一般提供を計画するが、調達・提供は未完了。',
+    source: 'Freedom Holding公式IR',
+    sourceUrl: 'https://ir.freedomholdingcorp.com/press-releases/detail/138/freedom-holding-corp-details-planned-400-million-nvidia',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-340', threadId: 'ai', date: '2026-12-23', weight: 2,
+    title: 'Fermion Research、264億パラメータの推論モデルを約4.8GBに圧縮し公開',
+    body: 'Inkling 2 Miniを基にしたNeutrino-2の圧縮重みを独自ライセンスで公開。開発元は16ビット重み52.14GBを約4.8GBに縮小し、9評価の平均精度を元の公開版の98.8％維持したと報告。16GBのMacBook Airでの推論も自社計測した。',
+    source: 'Fermion Research Hugging Faceモデルカード・公式研究発表',
+    sourceUrl: 'https://huggingface.co/FermionResearch/Neutrino-2',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-341', threadId: 'ai', date: '2026-12-23', weight: 1,
+    title: '秋田県大仙市で90億円規模のAIデータセンター立地協定を締結',
+    body: 'デジタルダイナミック、秋田県、大仙市が大曲企業団地のAIデータセンター整備に向け立地協定を締結した。第1期はGPUサーバーなどを含め約90億円の投資、約2MWの受電容量を計画し、2028年開設を予定。現時点で稼働を開始したものではない。',
+    source: '大仙市公式発表',
+    sourceUrl: 'https://www.city.daisen.lg.jp/archive/p20261223164806',
     sourceTier: 'primary',
   },
   {
@@ -55,6 +87,14 @@ export const EVENTS_2026_AI_PART_7: TimelineEvent[] = [
     body: 'Qwen3.5-0.8Bを基にする10種の専門モデルをCalibFlowで、16種をModuleFitで統合した各BF16重みをApache 2.0で公開。いずれも重み約1.75GBで、開発元は追加学習・推論時の追加演算なしに複数分野の能力を集約すると説明した。',
     source: 'inclusionAI Hugging Face モデルカード',
     sourceUrl: 'https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-343', threadId: 'ai', date: '2026-12-27', weight: 2,
+    title: 'inclusionAI、Qwen4-35B-A3Bを基に10専門モデルを統合した重みを公開',
+    body: 'inclusionAIはQwen4-35B-A3B系の10専門モデルをCalibFlowで統合したSparse-MoEをApache 2.0で公開した。BF16に加えQ8・Q4のGGUF重みも配布。開発元は再学習なしで統合し、推論時の追加演算を不要にしたと説明する。',
+    source: 'inclusionAI Hugging Faceモデルカード・コミット履歴',
+    sourceUrl: 'https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1',
     sourceTier: 'primary',
   },
 ];

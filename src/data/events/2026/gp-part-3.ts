@@ -25,4 +25,12 @@ export const EVENTS_2026_GP_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/20261225-ukmto_vra_overview_u.pdf?rev=c8f3f45a7c0c4e1b96f2dd102aacb353#page=4',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-152', threadId: 'gp', date: '2026-12-27', weight: 2,
+    title: 'JMIC、ホルムズ海峡の商船通航低迷と停泊混雑の継続を報告',
+    body: 'JMICの27日付報告では、ホルムズ海峡の商船交通量は2025年の水準を下回る。24〜26日の米側支援による通航は105件、同期間のS&Pによる別の船舶追跡集計では対象貨物船の通航は1件だった。監視対象の8停泊地では27日に約310隻が停泊し、混雑が続いた。',
+    source: 'UKMTO掲載 JMIC Advisory Note Update 126',
+    sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_126_27-dec.pdf?rev=5306461a53e047c4ab6ec97d4acd34ef',
+    sourceTier: 'primary',
+  },
 ];

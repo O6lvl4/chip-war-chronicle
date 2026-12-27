@@ -273,4 +273,12 @@ export const EVENTS_2026_JP: TimelineEvent[] = [
     sourceUrl: 'https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/ax.pdf#page=1',
     sourceTier: 'primary',
   },
+  {
+    id: 'jp-86', threadId: 'jp', date: '2026-12-25', weight: 2,
+    title: '政府、地域未来戦略実現フレームを閣議決定、産業クラスターの立地基盤を支援',
+    body: '地域未来特別枠は2027年度に国費約1兆円、2027〜31年度に5兆円以上を想定。2027年度は戦略産業クラスターの拠点整備657億円、道路・港湾・工業用水等3649億円を示した。半導体も関連するが、金額は全産業向けの枠で予算案は未成立。',
+    source: '内閣官房 地域未来戦略実現フレーム（概要）',
+    sourceUrl: 'https://www.cas.go.jp/jp/seisaku/chiikimirai/pdf/20261225_gaiyo.pdf#page=1',
+    sourceTier: 'primary',
+  },
 ];
