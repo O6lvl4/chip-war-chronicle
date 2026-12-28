@@ -2,6 +2,14 @@ import type { TimelineEvent } from '../../../types';
 
 export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
   {
+    id: 'si-223', threadId: 'si', date: '2026-12-22', weight: 2,
+    title: 'Samsung、AIサーバー向けLPDDR5Xメモリモジュールの仕様を公表',
+    body: 'SamsungはCES 2027のイノベーション賞を受けたAIサーバー向けLPDDR5X SOCAMM2の仕様を公表した。同社によると、帯域は1モジュール当たり最大153.6GB/sで、一般的なDDR5 RDIMMよりモジュールの外形を約7割小さく設計した。',
+    source: 'Samsung Semiconductor 技術ブログ',
+    sourceUrl: 'https://semiconductor.samsung.com/news-events/tech-blog/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-224', threadId: 'si', date: '2026-12-23', weight: 2,
     title: 'Qnity、台湾新竹の半導体材料拠点取得に3800万ドル投資へ',
     body: '先端半導体と先端パッケージ向け材料の製造・研究開発能力を拡張するため、新竹科学園区の既設拠点の取得契約を発表。土地約21.5万平方フィート、建物約29.7万平方フィート。必要な当局承認などを条件に2027年上期の取得完了、2028年下期の稼働を予定する。',
@@ -82,6 +90,14 @@ export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-243', threadId: 'si', date: '2026-12-24', weight: 2,
+    title: '台湾の穩懋半導体、龜山工場に新棟建設へ41.1億台湾ドル',
+    body: '化合物半導体の受託製造を手掛ける穩懋半導体は、既存の龜山工場に新たな建物を建設する計画を取締役会で承認した。投資予定額は約41.1億台湾ドルで、自己資金や銀行融資等を活用する。製品別の生産能力、完成時期は開示されていない。',
+    source: '穩懋半導体 公開資訊觀測站重大訊息原文（非凡新聞掲載）',
+    sourceUrl: 'https://news.ustv.com.tw/companynews/278408',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-230', threadId: 'si', date: '2026-12-25', weight: 2,
     title: 'レスター、東芝デバイスの株式51%取得で契約締結',
     body: '東芝デバイス＆ストレージとレスターは東芝デバイスの発行済株式51%をレスターへ譲渡する契約を締結。東芝デバイスは半導体・電子部品の販売会社で、譲渡後はレスター51%、東芝デバイス＆ストレージ49%の合弁となる。必要な手続き後、2027年6月1日の実行を目指す。',
@@ -127,6 +143,14 @@ export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
     body: '西安奕材の取締役会は武漢の既存シリコン材料計画への追加投資案を承認した。総投資額は約60億元、資本金20億元と残りの借入等で賄う予定。増強後の武漢地区の生産能力は月100万枚以上を見込む。単結晶研磨ウエハーとエピウエハーを対象とする。',
     source: '西安奕材 適時開示2026-047（中財網掲載）',
     sourceUrl: 'https://www.cfi.net.cn/p20261225002769.html',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'si-244', threadId: 'si', date: '2026-12-25', weight: 2,
+    title: '珂瑪科技、半導体向け石英部品の瀋陽晶潤を買収する計画を公表',
+    body: '中国の珂瑪科技は高純度・超高純度石英部品の開発・製造を手掛ける瀋陽晶潤半導体材料の株式66.69%を取得する計画を公表。株式・転換社債・現金を組み合わせる。監査・資産評価が未完了で買収額は未確定。株主総会や取引所の審査などが必要。',
+    source: '珂瑪科技 買収計画書要約（公告原本PDF・新浪財経掲載）',
+    sourceUrl: 'https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-25/9178ACBFF9-68985F68B631512F6AAAA5CF33303046.PDF',
     sourceTier: 'primary',
   },
   {

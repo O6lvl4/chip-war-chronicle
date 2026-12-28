@@ -266,6 +266,14 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'gp-153', threadId: 'gp', date: '2026-12-16', weight: 2,
+    title: '米アリゾナ州・メキシコの6団体が半導体供給網の協力覚書に署名',
+    body: 'アリゾナ商業公社は、両地域の産業・技術関連6団体による覚書の締結を発表した。アリゾナの半導体製造とソフトウェア・テスト・パッケージング・流通をつなぐ協力、サプライヤーの把握、人材育成を進める枠組みで、初期の12か月計画を設ける。資金拠出や個別投資を確約するものではない。',
+    source: 'Arizona Commerce Authority 発表（12月16日）',
+    sourceUrl: 'https://azcommerce-prod.azurewebsites.net/news-events/news/2026/12/arizona-mexico-mou-signing/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'gp-146', threadId: 'gp', date: '2026-12-17', weight: 2,
     title: '中国外務省、日台の経済枠組み協定を巡り日本側に抗議したと発表',
     body: '中国外務省の郭嘉昆報道官は、前日に東京で署名された日本と台湾の経済枠組み協定について、日本側に抗議したと述べた。中国と外交関係を持つ国が、台湾と主権を含意する公的な協定を交渉・締結することに反対する立場を示した。協定の停止や新たな貿易措置の発表ではない。',
@@ -279,14 +287,6 @@ export const EVENTS_2026_GP_PART_2: TimelineEvent[] = [
     body: '台湾外交部は、米大統領が18日に半導体規制への質問に答えた際の発言を受け、台湾と中国は互いに隷属せず、台湾製は台湾製だと説明した。米国などとの意思疎通を続け、ハイテク供給網への台湾の貢献について理解を求めるとした。',
     source: '台湾外交部',
     sourceUrl: 'https://www.mofa.gov.tw/News_Content.aspx?n=95&s=123650',
-    sourceTier: 'primary',
-  },
-  {
-    id: 'gp-148', threadId: 'gp', date: '2026-12-19', weight: 2,
-    title: '世界人工知能協力機構が初の理事会を上海で開催し、正式に活動開始',
-    body: '中国が設立を提唱した世界人工知能協力機構は上海で初の理事会全体会合を開き、正式に活動を始めた。創設加盟国から約300人の代表が参加し、議事規則、事務局の運営規則、財務規則などを承認した。会合ではAIの開発・ガバナンスと2027年の協力課題を議論した。',
-    source: '中国外交部 初回理事会発表',
-    sourceUrl: 'https://www.mfa.gov.cn/wjb_673085/zygy_673101/MZX/xgxw_673105/202612/t20261219_12082991.shtml',
     sourceTier: 'primary',
   },
 ];

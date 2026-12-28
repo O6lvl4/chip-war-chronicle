@@ -266,6 +266,14 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-242', threadId: 'si', date: '2026-12-18', weight: 2,
+    title: 'Micron、Wolfspeedの普通株式572万株を取得し9.6%保有',
+    body: 'Micronが12月23日付SEC提出書類で、18日に発行されたWolfspeed普通株式572万1299株を取得したことを開示。保有比率は9.6%。別途288万3398株分の新株予約権を保有するが、行使制限・必要な規制承認があり普通株式保有比率には含まない。',
+    source: 'Micron SEC Schedule 13G（12月23日提出）',
+    sourceUrl: 'https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/xslSCHEDULE_13G_X02/primary_doc.xml',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-221', threadId: 'si', date: '2026-12-21', weight: 2,
     title: 'Infineonとレゾナック、200mm SiCエピ材料の複数年供給契約を締結',
     body: '独Infineonとレゾナックは、直径200mmの炭化ケイ素（SiC）エピタキシャル材料を対象とする複数年の供給契約を締結した。Infineonは150mmから200mmへの製造移行を支え、電気自動車や再生可能エネルギー、AIデータセンター向け電源で使うSiCの供給元を多様化する。',
@@ -279,14 +287,6 @@ export const EVENTS_2026_SI_PART_4: TimelineEvent[] = [
     body: 'STMicroelectronicsは、ポルトガルのPICadvancedの買収を完了したと発表した。フォトニック・電子集積回路の設計、電気・光学特性の検証、試作、パッケージ開発の能力を取り込み、光通信向けシリコンフォトニクスの設計開発体制を拡充する。買収金額は発表資料では明らかにしていない。',
     source: 'STMicroelectronics Newsroom',
     sourceUrl: 'https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced-2026-c3432.html',
-    sourceTier: 'primary',
-  },
-  {
-    id: 'si-223', threadId: 'si', date: '2026-12-22', weight: 2,
-    title: 'Samsung、AIサーバー向けLPDDR5Xメモリモジュールの仕様を公表',
-    body: 'SamsungはCES 2027のイノベーション賞を受けたAIサーバー向けLPDDR5X SOCAMM2の仕様を公表した。同社によると、帯域は1モジュール当たり最大153.6GB/sで、一般的なDDR5 RDIMMよりモジュールの外形を約7割小さく設計した。',
-    source: 'Samsung Semiconductor 技術ブログ',
-    sourceUrl: 'https://semiconductor.samsung.com/news-events/tech-blog/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/',
     sourceTier: 'primary',
   },
 ];

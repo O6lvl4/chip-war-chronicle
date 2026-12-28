@@ -250,6 +250,14 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceTier: 'secondary',
   },
   {
+    id: 'mm-261', threadId: 'mm', date: '2026-12-23', weight: 2,
+    title: '台湾の11月卸売売上高が47.0％増、機械器具卸売は74.1％増',
+    body: '台湾経済部は11月の卸売業売上高が前年同月比47.0％増の1兆8463億台湾ドルと発表した。AIインフラ向けサーバー、メモリ、電子用化学品の出荷増加などにより機械器具卸売は74.1％増、化学材料卸売は34.8％増。半導体単独の売上ではない。',
+    source: '台湾経済部 115年11月批發、零售及餐飲業營業額統計',
+    sourceUrl: 'https://www.moea.gov.tw/MNS/POPULACE/news/News.aspx?kind=1&menu_id=40&news_id=124926',
+    sourceTier: 'primary',
+  },
+  {
     id: 'mm-255', threadId: 'mm', date: '2026-12-24', weight: 2,
     title: '台湾の1〜11月半導体製造装置輸出額が46.7％増、72億ドルに',
     body: '台湾財政部が統計速報を公表。1〜11月の半導体製造装置輸出額は前年同期比46.7％増の72億ドルで、機械輸出全体の25.5％を占めた。仕向け先は中国・香港が27.1％、ASEANが27.0％。ASEAN向けは前年同期比109.7％増だった。',
@@ -263,6 +271,14 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     body: '中国国家統計局が公表した規模以上工業企業（年主営業収入2000万元以上）の統計。1〜11月のコンピューター・通信・その他電子機器製造業の利益は前年同期比103.1%増の1兆2762.1億元、営業収入は21.8%増。工業企業全体の利益は14.8%増だった。',
     source: '中国国家統計局 1〜11月工業企業利益（表3）',
     sourceUrl: 'https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'mm-260', threadId: 'mm', date: '2026-12-28', weight: 2,
+    title: '日本の11月鉱工業生産は前月比0.2％増、半導体製造装置などが寄与',
+    body: '経済産業省が11月の鉱工業生産速報を公表。季節調整済み指数（2020年＝100）は102.6、前月比0.2％増。半導体製造装置などが寄与した生産用機械工業は4.1％増。電子部品・デバイス工業は混成ICやMOS型IC（メモリ）などが減少に寄与し2.1％減、前年同月比は7.6％増だった。',
+    source: '経済産業省・e-Stat 鉱工業指数2026年11月速報',
+    sourceUrl: 'https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040558934',
     sourceTier: 'primary',
   },
 ];
