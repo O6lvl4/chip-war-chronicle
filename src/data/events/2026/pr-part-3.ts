@@ -209,4 +209,20 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.moea.gov.tw/Mns/doit/news/News.aspx?kind=1&menu_id=13419&news_id=124962',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-227', threadId: 'pr', date: '2026-12-29', weight: 2,
+    title: '韓国産業通商部、中堅企業向け10件の重点技術候補に先端半導体パッケージを選定',
+    body: '中堅企業主導の大型研究開発事業で10件の技術候補を確定。AI向け大面積パネルパッケージ、高多層高速伝送、光統合（CPO）パッケージ、データセンター電源などが対象。緊急性の高い1件は2028年、残る9件は2029年着手を目標とし、資金交付は未発表。',
+    source: '韓国産業通商部 12月29日報道資料',
+    sourceUrl: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172595/view',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'pr-228', threadId: 'pr', date: '2026-12-29', weight: 2,
+    title: '韓国、資源安保の中核供給・需要機関の指定を38から78機関へ拡大',
+    body: '韓国産業通商部は資源安保協議会の追加指定案可決を公表。鉱物分野では鉱山開発だけでなく製錬・再資源化を担う企業へ供給側の範囲を広げ、重要鉱物を直接原料に用いる企業も需要側の対象に加える。78機関は石油・ガスを含む全分野の合計。',
+    source: '韓国産業通商部 12月29日報道資料',
+    sourceUrl: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172596/view',
+    sourceTier: 'primary',
+  },
 ];

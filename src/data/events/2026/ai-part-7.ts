@@ -137,4 +137,28 @@ export const EVENTS_2026_AI_PART_7: TimelineEvent[] = [
     sourceUrl: 'https://huggingface.co/inclusionAI/DT-OCR-1.0',
     sourceTier: 'primary',
   },
+  {
+    id: 'ai-349', threadId: 'ai', date: '2026-12-29', weight: 2,
+    title: 'OpenBMB、双方向映像・音声エージェント向けMiniCPM-o 5.5の重みを公開',
+    body: '12月23日にAPIを公開したモデルのBF16および量子化重みをApache 2.0で公開。350億パラメータ（30億活性）のMoEで、映像・音声入出力とツール呼び出しを並行処理。開発元は量子化等を用いたM4 iPad上の実行時メモリを7.58GiBと報告した。',
+    source: 'OpenBMB Hugging Face モデルカード',
+    sourceUrl: 'https://huggingface.co/openbmb/MiniCPM-o-5_5',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-350', threadId: 'ai', date: '2026-12-29', weight: 2,
+    title: 'inclusionAI、会話を続けながら処理を委譲できるLLaDA3.0-Liveの重みを公開',
+    body: '中国語と英語の双方向音声対話モデルの重みをApache 2.0で公開。音声入力を受けるThinkerは79億パラメータ（13億活性）のMoEで、音声出力を担うTalkerと分離。外部エージェントへの非同期委譲に対応し、公式リポジトリには両者の重みが掲載された。',
+    source: 'inclusionAI Hugging Face モデルカード',
+    sourceUrl: 'https://huggingface.co/inclusionAI/LLaDA3.0-Live',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'ai-351', threadId: 'ai', date: '2026-12-29', weight: 2,
+    title: 'Digi Power X、AI計算契約の顧客前受金2140万ドルを受領と発表',
+    body: '12月18日に公表した5年総額1億7160万ドルの計算契約について、23日に顧客前受金2140万ドルを受領したと明らかにした。追加分は契約条件付きで計4290万ドルの予定。GPU取得費約7000万ドルの一部に充てる計画で、Vera Rubin設備の稼働開始は2027年6月目標。',
+    source: 'Digi Power X 12月29日発表（ACCESS Newswire配信・Star Metro掲載）',
+    sourceUrl: 'https://www.starmetro.ca/en/Technology/836269-digi-power-x-receives-214-million-customer-deposit-for-1716-million-16-mw-ai-compute-contract.html',
+    sourceTier: 'primary',
+  },
 ];
