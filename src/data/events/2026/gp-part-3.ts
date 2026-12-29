@@ -18,6 +18,14 @@ export const EVENTS_2026_GP_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'gp-155', threadId: 'gp', date: '2026-12-21', weight: 2,
+    title: '欧州理事会議長、米議会の半導体製造装置輸出規制法案可決に懸念を表明',
+    body: 'コスタ欧州理事会議長は米議会でのMATCH Act可決を受け、技術流出防止の目標には賛同する一方、域外適用される輸出管理措置には反対すると声明。EU加盟国の規制上の自律性を強調し、発効前に米国との協議を求めた。新たなEU規則の採択ではない。',
+    source: '欧州理事会議長 12月21日声明',
+    sourceUrl: 'https://www.consilium.europa.eu/nl/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/',
+    sourceTier: 'primary',
+  },
+  {
     id: 'gp-150', threadId: 'gp', date: '2026-12-24', weight: 2,
     title: '中国商務部、米中の通商休戦を2027年7月10日まで延長する合意を公表',
     body: '中国商務部は、米中の経済貿易チームが2025年10月の釜山首脳会談で確認したクアラルンプール経済貿易協議の関連取り決めを、2027年1月10日から同年7月10日まで延長することで一致したと発表した。実施に関する告示は両国がそれぞれ国内手続きに従い公表するとしており、個別の半導体輸出許可の変更は確認されていない。',
@@ -47,6 +55,14 @@ export const EVENTS_2026_GP_PART_3: TimelineEvent[] = [
     body: '米大統領のチップ輸出規制法案と台湾を巡る発言について、台湾外交部が声明を公表。台湾と中国は互いに隷属しないとの立場を再確認し、対米投資拡大や先端技術協力を基に、半導体供給網の連携を強化するよう呼び掛けた。新たな投資や供給契約の締結は発表していない。',
     source: '台湾外交部 12月28日声明',
     sourceUrl: 'https://www.mofa.gov.tw/News_Content.aspx?n=97&s=123672',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'gp-156', threadId: 'gp', date: '2026-12-28', weight: 2,
+    title: '中国外務省、米半導体輸出規制法案に反対し対抗措置の可能性を表明',
+    body: '毛寧報道官は米輸出管理近代化法案に関し、法案が成立すれば世界の半導体供給網やAI協力に悪影響が及ぶとの立場を改めて示した。米国に立法手続きの停止を求め、そうでなければ対抗措置を取ると述べたが、具体的な措置の決定や発動は発表していない。',
+    source: '中国外務省 12月28日定例会見',
+    sourceUrl: 'https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087572.html',
     sourceTier: 'primary',
   },
 ];

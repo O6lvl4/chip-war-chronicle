@@ -281,4 +281,12 @@ export const EVENTS_2026_MM_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040558934',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-262', threadId: 'mm', date: '2026-12-28', weight: 2,
+    title: 'シンガポールの11月半導体生産は8.9％増、精密工学は54.7％増',
+    body: 'シンガポール経済開発庁によると11月製造業生産は前年同月比10.8％増。電子産業は14.4％増、うち半導体は8.9％増。精密工学部門は54.7％増で、同庁は機械・システム分野の半導体製造装置増産を主因に挙げた。精密工学全体と半導体単独の伸び率は異なる。',
+    source: 'シンガポール経済開発庁 11月製造業統計',
+    sourceUrl: 'https://assets.app.optical.gov.sg/edb/production/published/collections/corporate_news/en%252Fmonthly-manufacturing-performance/7e3586d5-6209-41d7-9393-af4a452e020e.pdf#page=1',
+    sourceTier: 'primary',
+  },
 ];
