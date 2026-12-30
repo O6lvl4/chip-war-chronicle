@@ -50,6 +50,14 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'ai-352', threadId: 'ai', date: '2026-12-04', weight: 2,
+    title: 'MiniMax、2.74兆パラメータのM4をAPIで提供開始',
+    body: 'MiniMaxは総2.74兆・活性660億パラメータのマルチモーダルモデルM4をAPI、M Plan、MiniMax Codeで提供開始。100万トークンの文脈に対応し、Huawei 950DTなどに最適化。重みは安全性評価後の公開予定で、発表時点では未公開。',
+    source: 'MiniMax公式研究ブログ（IR掲載日12月4日）',
+    sourceUrl: 'https://www.minimax.io/blog/m4',
+    sourceTier: 'primary',
+  },
+  {
     id: 'ai-301', threadId: 'ai', date: '2026-12-07', weight: 2,
     title: 'Cerebras、ブラジル初のAI推論拠点で合意 当初は32.5MW',
     body: '米Cerebrasは、同社でブラジル初となるAI推論設備をScala Data Centersが受け入れる契約を発表した。設置先はサンパウロ都市圏のTamboréキャンパスで、当初の設備向け電力容量は32.5MW。稼働開始日や設置する半導体の台数は発表していない。',
@@ -279,14 +287,6 @@ export const EVENTS_2026_AI_PART_6: TimelineEvent[] = [
     body: '40億パラメータのループ型言語モデルNemotron Labs Dory2.0を公開。共有層の反復数を推論時に変更でき、パラメータ数を増やさず計算量を調整する。最大26万トークンの文脈に対応し、BF16重みをOpenMDW 1.1で配布。公開ファイルは約8.25GB。',
     source: 'NVIDIA Hugging Faceモデルカード',
     sourceUrl: 'https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16',
-    sourceTier: 'primary',
-  },
-  {
-    id: 'ai-328', threadId: 'ai', date: '2026-12-22', weight: 1,
-    title: 'Zyphra、音声統合モデルZONOS3-Smallの重みを公開',
-    body: 'Zyphraが総610億・活性39億パラメータのMoE音声モデルをApache 2.0で公開した。音声合成、音声認識、音声理解を単一モデルに統合。公式リポジトリにBF16・量子化済み重みがあり、提供元によれば8ビット量子化で80GB GPU 1基に収まる。',
-    source: 'Zyphra公式モデルカード',
-    sourceUrl: 'https://huggingface.co/Zyphra/ZONOS3-Small',
     sourceTier: 'primary',
   },
 ];

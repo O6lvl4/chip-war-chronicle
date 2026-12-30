@@ -210,6 +210,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'pr-229', threadId: 'pr', date: '2026-12-28', weight: 2,
+    title: 'デジタル庁、ガバメントAI「源内」向け基盤モデルの調達公募を開始',
+    body: 'デジタル庁は2027年度のガバメントAI「源内」向け基盤モデル使用権の購入公募を開始した。日本語テキストを主とし、政府クラウド上でH100相当2基（計160GB、性能面の理由を示す例外は4基・320GBまで）による推論や外部通信に依存しない動作を要求。申請期限は2027年1月27日であり、契約締結前の段階。',
+    source: 'デジタル庁 調達公告・仕様書',
+    sourceUrl: 'https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/0397e613/20261228_procurement_public_notice_outline_genai_02.pdf',
+    sourceTier: 'primary',
+  },
+  {
     id: 'pr-227', threadId: 'pr', date: '2026-12-29', weight: 2,
     title: '韓国産業通商部、中堅企業向け10件の重点技術候補に先端半導体パッケージを選定',
     body: '中堅企業主導の大型研究開発事業で10件の技術候補を確定。AI向け大面積パネルパッケージ、高多層高速伝送、光統合（CPO）パッケージ、データセンター電源などが対象。緊急性の高い1件は2028年、残る9件は2029年着手を目標とし、資金交付は未発表。',
@@ -223,6 +231,14 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     body: '韓国産業通商部は資源安保協議会の追加指定案可決を公表。鉱物分野では鉱山開発だけでなく製錬・再資源化を担う企業へ供給側の範囲を広げ、重要鉱物を直接原料に用いる企業も需要側の対象に加える。78機関は石油・ガスを含む全分野の合計。',
     source: '韓国産業通商部 12月29日報道資料',
     sourceUrl: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172596/view',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'pr-230', threadId: 'pr', date: '2026-12-30', weight: 2,
+    title: '韓国産業通商部、半導体・ロボットなど28社の事業再編計画を承認',
+    body: '韓国産業通商部が28社の事業再編計画を承認。対象には半導体洗浄剤のグリーンケミカル、ガラス基板の微細孔検査装置のMachine&Visionを含む。全28社で今後5年間に1,693億ウォンの投資と463人の新規雇用を計画しており、投資実績や補助金額ではない。',
+    source: '韓国産業通商部 報道資料',
+    sourceUrl: 'https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/768e09c8a92104975e70021308846091#page=1',
     sourceTier: 'primary',
   },
 ];
