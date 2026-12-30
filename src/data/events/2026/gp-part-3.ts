@@ -65,4 +65,20 @@ export const EVENTS_2026_GP_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087572.html',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-157', threadId: 'gp', date: '2026-12-28', weight: 2,
+    title: '中国とメコン5か国、サプライチェーン・AI協力を桂林宣言に明記',
+    body: '中国、カンボジア、ラオス、ミャンマー、タイ、ベトナムの首脳会議で桂林宣言を公表。産業・サプライチェーン協力の強化に関する共同声明とAI活用によるデジタル変革の共同イニシアチブを採択した。デジタル経済の閣僚級対話制度は今後の検討事項とした。',
+    source: '中国外務省 桂林宣言',
+    sourceUrl: 'https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261228_12087430.html',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'gp-158', threadId: 'gp', date: '2026-12-30', weight: 2,
+    title: '米EIA、ホルムズ海峡を回避する石油輸送量が日量550万バレルに増加と報告',
+    body: '米エネルギー情報局が船舶追跡データを分析し、サウジアラビア、UAE、イラクの原油をホルムズ海峡を回避して輸送する港からの積出量は、2025年の日量約240万バレルから2026年3〜11月は約550万バレルに増えたと報告した。積出量にはサウジ国内輸送分も含む。',
+    source: '米EIA Today in Energy（Vortexa集計）',
+    sourceUrl: 'https://www.eia.gov/todayinenergy/detail.php?id=68684',
+    sourceTier: 'primary',
+  },
 ];
