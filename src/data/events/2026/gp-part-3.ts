@@ -81,4 +81,12 @@ export const EVENTS_2026_GP_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.eia.gov/todayinenergy/detail.php?id=68684',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-159', threadId: 'gp', date: '2026-12-31', weight: 2,
+    title: 'JMIC、ホルムズ海峡の通航低迷と停泊混雑を報告、停泊船の計測方法も変更',
+    body: 'JMICの31日付報告によると、海峡の商船通航は2025年の水準を下回る。監視対象8停泊地で新しい固定境界のAIS集計による停泊船は31日約406隻、再集計した27日約407隻とほぼ同水準。前回公表の約310隻との差は集計方法変更を含み、混雑の急増とはみなせない。',
+    source: 'UKMTO掲載 JMIC Advisory Note Update 127、8ページ',
+    sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf?rev=b0f6f546dbb547918393696e5a1ca8dc#page=8',
+    sourceTier: 'primary',
+  },
 ];

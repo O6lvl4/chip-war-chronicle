@@ -281,4 +281,12 @@ export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
     sourceUrl: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800424',
     sourceTier: 'primary',
   },
+  {
+    id: 'si-259', threadId: 'si', date: '2026-12-31', weight: 2,
+    title: '中国の光智科技、Coherent向け6インチInP基板の6.01億ドル供給契約を締結',
+    body: '光智科技は香港子会社がCoherentの欧州工場に2027〜29年に6インチリン化インジウム基板を供給する契約を締結したと公表した。3年間の前払金は計1.65億ドルで、一部受領済み。実際の取引額は注文と中国の輸出許可数量に左右される。',
+    source: '光智科技 取引所提出資料（2026-082）',
+    sourceUrl: 'https://static.cninfo.com.cn/finalpage/2026-12-31/1225762442.PDF',
+    sourceTier: 'primary',
+  },
 ];
