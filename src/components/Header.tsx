@@ -28,7 +28,7 @@ export default function Header({ threads, state, onFitAll }: Props) {
       <div className="brand">
         <span className="brand-main">半導体</span>
         <span className="brand-sub">と世界情勢</span>
-        <span className="brand-range">2018–2026</span>
+        <span className="brand-range">2018–2027</span>
       </div>
       <div className="vsep" />
       <div className="chips">

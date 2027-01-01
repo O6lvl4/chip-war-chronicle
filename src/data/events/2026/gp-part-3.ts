@@ -89,4 +89,12 @@ export const EVENTS_2026_GP_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.ukmto.org/-/media/ukmto/products/update-127-jmic-advisory-31-dec.pdf?rev=b0f6f546dbb547918393696e5a1ca8dc#page=8',
     sourceTier: 'primary',
   },
+  {
+    id: 'gp-160', threadId: 'gp', date: '2026-12-31', weight: 2,
+    title: '中国外務省、米コネクテッド車安全保障法に反対を表明',
+    body: '中国外務省の毛寧報道官は、トランプ米大統領によるコネクテッド車安全保障法への署名に関する質問に対し、米国が国家安全保障の概念を拡張し、保護主義的措置によって世界の供給網を損なうと批判。中国の権益を守る方針を述べた。具体的な対抗措置の発表はなかった。',
+    source: '中国外交部 12月31日定例記者会見',
+    sourceUrl: 'https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202612/t20261231_12089413.shtml',
+    sourceTier: 'primary',
+  },
 ];

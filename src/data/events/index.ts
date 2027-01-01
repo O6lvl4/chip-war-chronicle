@@ -75,6 +75,8 @@ import { EVENTS_2026_MM_PART_4 } from './2026/mm-part-4';
 import { EVENTS_2026_MM_PART_5 } from './2026/mm-part-5';
 import { EVENTS_2026_MM_PART_6 } from './2026/mm-part-6';
 import { EVENTS_2026_JP } from './2026/jp';
+import { EVENTS_2027_AI } from './2027/ai';
+import { EVENTS_2027_MM } from './2027/mm';
 
 export const EVENTS: TimelineEvent[] = [
   ...EVENTS_2018_SI,
@@ -152,4 +154,6 @@ export const EVENTS: TimelineEvent[] = [
   ...EVENTS_2026_MM_PART_5,
   ...EVENTS_2026_MM_PART_6,
   ...EVENTS_2026_JP,
+  ...EVENTS_2027_AI,
+  ...EVENTS_2027_MM,
 ];
