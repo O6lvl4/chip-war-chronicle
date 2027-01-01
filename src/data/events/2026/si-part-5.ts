@@ -178,6 +178,14 @@ export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-262', threadId: 'si', date: '2026-12-26', weight: 2,
+    title: '中国の京儀装備、北京で半導体製造装置の生産拠点に約11.55億元を投資へ',
+    body: '京儀装備は、北京市経済技術開発区で半導体製造用の高機能温度制御装置と真空ポンプの生産拠点を新設する計画を公表した。取締役会が承認済みで、総投資額は約11.55億元、建設期間は4年を想定する。用地取得、環境影響評価、建設許可等は未了。',
+    source: '京儀装備 取締役会公告2026-032（巨潮資訊網）',
+    sourceUrl: 'https://static.cninfo.com.cn/finalpage/2026-12-26/1225747535.PDF',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-237', threadId: 'si', date: '2026-12-27', weight: 3,
     title: 'SK hynix、8層HBM4Eの開発を完了し量産を開始',
     body: 'SK hynixは32GbのDRAMダイを8枚積層した32GBのHBM4Eの開発を完了し、量産を開始したと発表した。1c世代DRAMと12nmベースダイを使用し、ピン当たり16Gbps超、従来のHBM4比で電力効率20％超の改善を報告。顧客認証用の量産品供給を進める。',
@@ -226,6 +234,14 @@ export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'si-263', threadId: 'si', date: '2026-12-28', weight: 1,
+    title: '韓国DI、Samsungの中国西安拠点向け半導体検査装置210億ウォンを受注',
+    body: '韓国の半導体検査装置メーカーDIは、Samsung (China) Semiconductorから同日付の発注を受けたと開示した。契約額は210億ウォン（付加価値税別）で、納入先は中国西安。契約期間は2026年12月28日から2027年6月30日、納入後90％、検収後10％を支払う条件。',
+    source: 'DI 韓国金融監督院DART 自律公示（20261228800116）',
+    sourceUrl: 'https://dart.fss.or.kr/report/viewer.do?rcpNo=20261228800116&dcmNo=11722907&eleId=0&offset=0&length=0&dtd=HTML',
+    sourceTier: 'primary',
+  },
+  {
     id: 'si-249', threadId: 'si', date: '2026-12-29', weight: 2,
     title: 'TCL中環の子会社、合肥に約82億元の300mmシリコンウエハー工場を計画',
     body: 'TCL中環は、中環領先が合肥経済技術開発区で300mm研磨ウエハー月40万枚・エピウエハー月20万枚の工場を計画すると開示。総投資は約82億元、3社で登録資本31億元の合弁会社を設立予定。事業計画は取締役会で可決したが株主総会の審議が必要。',
@@ -271,22 +287,6 @@ export const EVENTS_2026_SI_PART_5: TimelineEvent[] = [
     body: '半導体後工程のChipMOSは台湾の合作金庫銀行を主幹事とする8金融機関から、期間7年・総額240億台湾ドル（約7.29億米ドル）の協調融資枠を確保したと発表した。台湾投資促進施策の対象案件で設備購入・生産能力拡張や施設取得、運転資金などに充てる。',
     source: 'ChipMOS 公式プレスリリース（PR Newswire配信）',
     sourceUrl: 'https://www.prnewswire.com/news-releases/chipmos-secures-nt24-0-billion-syndicated-credit-facility-to-support-long-term-growth-302976170.html',
-    sourceTier: 'primary',
-  },
-  {
-    id: 'si-253', threadId: 'si', date: '2026-12-30', weight: 1,
-    title: '韓国KEC、亀尾工場の次世代パワー半導体ライン増設投資を419億ウォンに縮小',
-    body: 'KECは2024年決定の亀尾工場の次世代パワー半導体生産ライン増設計画を訂正し、投資額を648億ウォンから419億ウォンに減額した。既存設備の活用で新規設備の規模を見直し、設備購入日程の変更に伴い投資終了予定を2026年末から2027年末へ延期した。',
-    source: 'KEC DART訂正開示',
-    sourceUrl: 'https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800424',
-    sourceTier: 'primary',
-  },
-  {
-    id: 'si-259', threadId: 'si', date: '2026-12-31', weight: 2,
-    title: '中国の光智科技、Coherent向け6インチInP基板の6.01億ドル供給契約を締結',
-    body: '光智科技は香港子会社がCoherentの欧州工場に2027〜29年に6インチリン化インジウム基板を供給する契約を締結したと公表した。3年間の前払金は計1.65億ドルで、一部受領済み。実際の取引額は注文と中国の輸出許可数量に左右される。',
-    source: '光智科技 取引所提出資料（2026-082）',
-    sourceUrl: 'https://static.cninfo.com.cn/finalpage/2026-12-31/1225762442.PDF',
     sourceTier: 'primary',
   },
 ];

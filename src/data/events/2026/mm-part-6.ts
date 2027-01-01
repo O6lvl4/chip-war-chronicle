@@ -89,4 +89,28 @@ export const EVENTS_2026_MM_PART_6: TimelineEvent[] = [
     sourceUrl: 'https://indexes.nasdaq.com/Index/Overview/SOX',
     sourceTier: 'primary',
   },
+  {
+    id: 'mm-275', threadId: 'mm', date: '2026-12-31', weight: 2,
+    title: 'TrendForce、AI向け光通信部品の供給不足とスポット価格上昇を報告',
+    body: 'TrendForceによると、AI光接続向けのInP基板・レーザーやDSPなどの不足で1.6T光トランシーバーの原価が上昇。中国の緊急注文向けスポット価格は800Gで10％、1.6Tで25〜30％上昇し、3インチInP基板は第4四半期に1枚1600ドルと前年同期の約3.56倍に達した。一方、長期契約などで大口向け価格の上昇余地は限られる。',
+    source: 'TrendForce 12月31日 光通信部品市場調査',
+    sourceUrl: 'https://www.trendforce.com/presscenter/news/20261231-13382.html',
+    sourceTier: 'secondary',
+  },
+  {
+    id: 'mm-276', threadId: 'mm', date: '2026-12-31', weight: 2,
+    title: '12月NANDウエハー契約価格、全製品区分で下落幅拡大とTrendForce',
+    body: 'TrendForceの公開調査要旨によると、2026年末のNANDフラッシュウエハー契約価格は全製品区分で下落幅が拡大し、中容量TLCの下落が最大だった。供給側が在庫削減のため大幅に値下げした一方、消費者向けモジュールメーカーの買い入れは高在庫と資金繰りの制約で低調だった。',
+    source: 'TrendForce NAND Flash Wafer Contract Price Dec. 2026 公開調査要旨',
+    sourceUrl: 'https://www.trendforce.com/research/download/RP261231GC',
+    sourceTier: 'secondary',
+  },
+  {
+    id: 'mm-277', threadId: 'mm', date: '2026-12-31', weight: 2,
+    title: '台湾加権指数、2026年末は38835.27、前年末比34.08％高',
+    body: '台湾証券取引所の時系列データでは、12月31日の加権指数終値は38835.27。前日終値39075.91から0.62％下落したが、2025年12月末終値28963.60と比較すると年間では約34.08％上昇した。',
+    source: '台湾証券取引所 日次指数履歴（2026年12月）及び2025年12月月報',
+    sourceUrl: 'https://www.twse.com.tw/en/indicesReport/MI_5MINS_HIST?date=20261216&response=html',
+    sourceTier: 'primary',
+  },
 ];

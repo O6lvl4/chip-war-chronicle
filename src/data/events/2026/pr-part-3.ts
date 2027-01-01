@@ -273,4 +273,20 @@ export const EVENTS_2026_PR_PART_3: TimelineEvent[] = [
     sourceUrl: 'https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/',
     sourceTier: 'primary',
   },
+  {
+    id: 'pr-235', threadId: 'pr', date: '2026-12-31', weight: 2,
+    title: '韓国、半導体工場のガス設備の安全基準特例案を公表',
+    body: '韓国産業通商部は半導体供給拡大に伴う設備増設に対応し、半導体製造用高圧・都市ガス施設の設置・技術・検査基準の特例案を公表した。容器保管室単位での技術審査の一括申請などを盛り込み、2027年1月21日まで意見募集する。制定・施行の決定ではない。',
+    source: '韓国産業通商部 公告2026-784号（PDF）',
+    sourceUrl: 'https://www.motir.go.kr/attach/down/257d75390a745563489f7d776ebe6b48/0255500dd32b7ba0fe55ad12ae906903/778bdbf5db9ced7c8fd52756c00bf0cd',
+    sourceTier: 'primary',
+  },
+  {
+    id: 'pr-236', threadId: 'pr', date: '2026-12-31', weight: 1,
+    title: '台湾経済部、半導体向けドライフィルムレジスト新工場の投資申請を承認',
+    body: '台湾経済部は投資促進3施策の年内最終審査で6社、総額約79億台湾ドルの申請を承認。大東樹脂は中部科学園区二林に高機能ドライフィルムレジストの専用生産ラインを備える新工場を計画し、44人の雇用を見込む。同社単独の投資額は非公表。',
+    source: '台湾経済部 投資促進司 12月31日発表',
+    sourceUrl: 'https://www.moea.gov.tw/MNS/POPULACE/news/News.aspx?kind=1&menu_id=40&news_id=124984',
+    sourceTier: 'primary',
+  },
 ];

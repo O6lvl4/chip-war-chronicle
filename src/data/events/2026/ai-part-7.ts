@@ -170,6 +170,14 @@ export const EVENTS_2026_AI_PART_7: TimelineEvent[] = [
     sourceTier: 'primary',
   },
   {
+    id: 'ai-379', threadId: 'ai', date: '2026-12-28', weight: 2,
+    title: 'L&T傘下Vyoma.AI、NVIDIA出資のLTN Compute構想を発表',
+    body: 'インドのLarsen & Toubro傘下Vyoma.AIが、NVIDIAを創業時投資家とするAI計算基盤LTN Computeを正式発表。NVIDIA DSXに沿ったGW級AIファクトリーの整備を計画する。今回の発表では稼働開始日、確定容量、投資額は公表していない。',
+    source: 'Larsen & Toubro公式発表',
+    sourceUrl: 'https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia',
+    sourceTier: 'primary',
+  },
+  {
     id: 'ai-349', threadId: 'ai', date: '2026-12-29', weight: 2,
     title: 'OpenBMB、双方向映像・音声エージェント向けMiniCPM-o 5.5の重みを公開',
     body: '12月23日にAPIを公開したモデルのBF16および量子化重みをApache 2.0で公開。350億パラメータ（30億活性）のMoEで、映像・音声入出力とツール呼び出しを並行処理。開発元は量子化等を用いたM4 iPad上の実行時メモリを7.58GiBと報告した。',
@@ -279,14 +287,6 @@ export const EVENTS_2026_AI_PART_7: TimelineEvent[] = [
     body: 'LastKV-H3とLastKV-Qwen4-Previewの重みを公開し、各モデルカードはMIT、Apache 2.0と記載する。Qwen4版では大域KVを10層から1層で共有し、BF16で1トークン当たり20KiBから2KiBへ削減する設計。性能値は開発者報告で独立検証ではない。',
     source: 'LastKV公式研究リポジトリ・Hugging Face公開重み',
     sourceUrl: 'https://github.com/Zefan-Cai/LastKV',
-    sourceTier: 'primary',
-  },
-  {
-    id: 'ai-367', threadId: 'ai', date: '2026-12-30', weight: 2,
-    title: 'Xiaomi、ロボット向け基盤モデルXiaomi-Robotics-2を発表',
-    body: '小米がロボット操作向けモデルを発表。200超のオープンタスクへの対応や工場での20時間連続箱折りを開発元が報告した。モデルの重みやAPIは今後の提供予定であり、発表時点でダウンロード可能な公開重みや商用稼働を確認したものではない。',
-    source: 'Xiaomi Robotics公式発表',
-    sourceUrl: 'https://robotics.xiaomi.com/xiaomi-robotics-2.html',
     sourceTier: 'primary',
   },
 ];
